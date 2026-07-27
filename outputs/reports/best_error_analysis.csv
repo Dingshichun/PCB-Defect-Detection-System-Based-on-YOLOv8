@@ -1,0 +1,1512 @@
+image,source,gt_objects,pred_objects,gt_classes,pred_classes
+deeppcb_00041028.jpg,DeepPCB,8,8,"{0: 1, 1: 1, 2: 2, 3: 3, 4: 1}","{4: 1, 2: 2, 3: 3, 0: 1, 1: 1}"
+deeppcb_00041040.jpg,DeepPCB,8,8,"{0: 1, 1: 1, 2: 3, 4: 2, 3: 1}","{4: 2, 2: 3, 3: 1, 1: 1, 0: 1}"
+deeppcb_00041049.jpg,DeepPCB,7,7,"{0: 2, 1: 2, 3: 3}","{3: 3, 0: 2, 1: 2}"
+deeppcb_00041050.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 2: 2, 3: 1}","{3: 1, 2: 2, 0: 1, 1: 1}"
+deeppcb_00041053.jpg,DeepPCB,8,8,"{0: 2, 1: 1, 2: 3, 3: 1, 4: 1}","{4: 1, 3: 1, 2: 3, 1: 1, 0: 2}"
+deeppcb_00041054.jpg,DeepPCB,6,6,"{2: 3, 1: 1, 3: 2}","{2: 3, 3: 2, 1: 1}"
+deeppcb_00041055.jpg,DeepPCB,6,6,"{0: 2, 2: 2, 3: 1, 4: 1}","{4: 1, 2: 2, 3: 1, 0: 2}"
+deeppcb_00041059.jpg,DeepPCB,6,6,"{0: 2, 3: 1, 4: 1, 1: 1, 2: 1}","{4: 1, 2: 1, 3: 1, 0: 2, 1: 1}"
+deeppcb_00041061.jpg,DeepPCB,7,7,"{0: 2, 2: 1, 4: 1, 3: 2, 1: 1}","{4: 1, 2: 1, 3: 2, 1: 1, 0: 2}"
+deeppcb_00041081.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 1: 1, 2: 1, 3: 1, 0: 1}"
+deeppcb_00041083.jpg,DeepPCB,5,5,"{0: 2, 2: 1, 4: 1, 3: 1}","{4: 1, 2: 1, 3: 1, 0: 2}"
+deeppcb_00041096.jpg,DeepPCB,7,7,"{0: 2, 1: 1, 2: 2, 4: 2}","{4: 2, 2: 2, 0: 2, 1: 1}"
+deeppcb_00041104.jpg,DeepPCB,7,7,"{0: 2, 2: 3, 3: 1, 4: 1}","{4: 1, 2: 3, 0: 2, 3: 1}"
+deeppcb_00041107.jpg,DeepPCB,6,6,"{3: 3, 4: 2, 2: 1}","{4: 2, 3: 3, 2: 1}"
+deeppcb_00041109.jpg,DeepPCB,7,7,"{2: 3, 3: 3, 4: 1}","{4: 1, 3: 3, 2: 3}"
+deeppcb_00041110.jpg,DeepPCB,7,7,"{2: 3, 1: 2, 4: 1, 3: 1}","{2: 3, 4: 1, 3: 1, 1: 2}"
+deeppcb_00041112.jpg,DeepPCB,7,7,"{0: 1, 1: 1, 2: 2, 4: 2, 3: 1}","{4: 2, 2: 2, 1: 1, 3: 1, 0: 1}"
+deeppcb_00041123.jpg,DeepPCB,7,7,"{0: 1, 1: 1, 2: 3, 4: 1, 3: 1}","{4: 1, 2: 3, 3: 1, 1: 1, 0: 1}"
+deeppcb_00041126.jpg,DeepPCB,10,10,"{0: 1, 2: 4, 3: 3, 4: 2}","{4: 2, 3: 3, 2: 4, 0: 1}"
+deeppcb_00041128.jpg,DeepPCB,6,6,"{0: 1, 1: 1, 2: 1, 3: 2, 4: 1}","{4: 1, 3: 2, 2: 1, 1: 1, 0: 1}"
+deeppcb_00041129.jpg,DeepPCB,9,11,"{0: 2, 1: 2, 2: 3, 4: 1, 3: 1}","{4: 1, 3: 1, 1: 3, 2: 4, 0: 2}"
+deeppcb_00041130.jpg,DeepPCB,7,7,"{0: 1, 2: 3, 3: 2, 4: 1}","{4: 1, 3: 2, 0: 1, 2: 3}"
+deeppcb_00041136.jpg,DeepPCB,10,11,"{0: 2, 1: 3, 3: 2, 4: 2, 2: 1}","{4: 3, 1: 3, 3: 2, 2: 1, 0: 2}"
+deeppcb_00041144.jpg,DeepPCB,7,7,"{0: 2, 1: 2, 4: 2, 3: 1}","{4: 2, 0: 2, 3: 1, 1: 2}"
+deeppcb_00041159.jpg,DeepPCB,6,6,"{0: 1, 1: 1, 3: 1, 4: 1, 2: 2}","{4: 1, 1: 1, 3: 1, 2: 2, 0: 1}"
+deeppcb_00041164.jpg,DeepPCB,8,8,"{0: 3, 3: 2, 4: 1, 2: 2}","{4: 1, 3: 2, 2: 2, 0: 3}"
+deeppcb_00041169.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 2: 1, 3: 1, 0: 1, 1: 1}"
+deeppcb_00041170.jpg,DeepPCB,7,8,"{0: 2, 1: 1, 3: 1, 2: 2, 4: 1}","{3: 1, 4: 1, 2: 3, 0: 2, 1: 1}"
+deeppcb_00041176.jpg,DeepPCB,7,7,"{0: 2, 1: 1, 2: 2, 3: 1, 4: 1}","{0: 2, 4: 1, 2: 2, 3: 1, 1: 1}"
+deeppcb_00041177.jpg,DeepPCB,6,7,"{0: 1, 1: 1, 2: 2, 3: 2}","{1: 1, 3: 3, 2: 2, 0: 1}"
+deeppcb_00041178.jpg,DeepPCB,7,7,"{0: 2, 2: 3, 3: 1, 4: 1}","{4: 1, 2: 3, 3: 1, 0: 2}"
+deeppcb_00041183.jpg,DeepPCB,7,7,"{0: 2, 2: 1, 3: 2, 1: 2}","{3: 2, 1: 2, 2: 1, 0: 2}"
+deeppcb_00041197.jpg,DeepPCB,5,5,"{0: 1, 2: 3, 4: 1}","{4: 1, 2: 3, 0: 1}"
+deeppcb_13000009.jpg,DeepPCB,8,10,"{0: 2, 2: 1, 4: 2, 3: 2, 1: 1}","{4: 4, 1: 1, 0: 2, 2: 1, 3: 2}"
+deeppcb_13000015.jpg,DeepPCB,6,14,"{2: 2, 3: 2, 4: 2, 1: 0}","{4: 9, 3: 2, 2: 2, 1: 1}"
+deeppcb_13000016.jpg,DeepPCB,5,8,"{2: 2, 3: 2, 4: 1}","{4: 4, 2: 2, 3: 2}"
+deeppcb_13000019.jpg,DeepPCB,11,12,"{0: 3, 1: 2, 2: 2, 3: 2, 4: 2}","{3: 2, 4: 2, 2: 3, 1: 2, 0: 3}"
+deeppcb_13000027.jpg,DeepPCB,10,10,"{0: 2, 1: 2, 2: 2, 3: 2, 4: 2}","{4: 2, 0: 2, 2: 2, 3: 1, 1: 3}"
+deeppcb_13000030.jpg,DeepPCB,10,10,"{0: 2, 1: 2, 2: 2, 4: 2, 3: 2}","{4: 2, 2: 2, 3: 2, 1: 2, 0: 2}"
+deeppcb_13000033.jpg,DeepPCB,6,6,"{0: 1, 2: 3, 3: 1, 4: 1}","{4: 1, 2: 4, 3: 1, 0: 0}"
+deeppcb_13000037.jpg,DeepPCB,10,10,"{0: 2, 1: 2, 2: 2, 3: 2, 4: 2}","{4: 2, 2: 2, 0: 2, 1: 2, 3: 2}"
+deeppcb_13000046.jpg,DeepPCB,6,6,"{0: 1, 1: 2, 3: 1, 4: 1, 2: 1}","{4: 1, 2: 1, 3: 1, 1: 2, 0: 1}"
+deeppcb_13000050.jpg,DeepPCB,6,7,"{0: 1, 1: 1, 3: 1, 4: 1, 2: 2}","{4: 1, 1: 2, 2: 2, 3: 1, 0: 1}"
+deeppcb_13000053.jpg,DeepPCB,4,4,"{0: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 2: 1, 0: 1, 3: 1}"
+deeppcb_13000055.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 3: 1, 4: 1}","{4: 1, 3: 1, 1: 1, 0: 1}"
+deeppcb_13000058.jpg,DeepPCB,8,9,"{0: 2, 1: 1, 2: 3, 4: 1, 3: 1}","{4: 1, 2: 4, 3: 1, 1: 1, 0: 2}"
+deeppcb_13000060.jpg,DeepPCB,4,4,"{2: 3, 4: 1}","{4: 1, 2: 3}"
+deeppcb_13000062.jpg,DeepPCB,6,6,"{0: 2, 1: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 3: 1, 2: 1, 1: 1, 0: 2}"
+deeppcb_13000063.jpg,DeepPCB,8,8,"{0: 3, 2: 3, 3: 1, 1: 1}","{2: 3, 0: 3, 3: 1, 1: 1}"
+deeppcb_13000065.jpg,DeepPCB,6,6,"{0: 2, 1: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 2: 1, 0: 2, 3: 1, 1: 1}"
+deeppcb_13000067.jpg,DeepPCB,9,11,"{0: 2, 1: 1, 2: 2, 3: 3, 4: 1}","{4: 1, 2: 3, 3: 4, 1: 1, 0: 2}"
+deeppcb_13000068.jpg,DeepPCB,7,7,"{0: 2, 1: 2, 3: 2, 2: 1}","{2: 1, 3: 2, 0: 2, 1: 2}"
+deeppcb_13000069.jpg,DeepPCB,6,7,"{0: 1, 1: 2, 2: 1, 3: 1, 4: 1}","{4: 1, 3: 1, 2: 2, 1: 2, 0: 1}"
+deeppcb_13000072.jpg,DeepPCB,5,5,"{0: 1, 3: 3, 4: 1}","{4: 1, 3: 3, 0: 1}"
+deeppcb_13000080.jpg,DeepPCB,10,10,"{0: 2, 2: 3, 4: 2, 1: 3}","{4: 2, 2: 3, 0: 2, 1: 3}"
+deeppcb_13000082.jpg,DeepPCB,5,5,"{0: 2, 1: 1, 3: 1, 4: 1}","{4: 1, 1: 1, 3: 1, 0: 2}"
+deeppcb_13000085.jpg,DeepPCB,8,8,"{0: 3, 2: 2, 4: 1, 3: 1, 1: 1}","{4: 1, 2: 2, 3: 1, 1: 1, 0: 3}"
+deeppcb_13000090.jpg,DeepPCB,4,5,"{0: 2, 3: 1, 4: 1, 2: 0}","{4: 1, 3: 1, 0: 2, 2: 1}"
+deeppcb_13000096.jpg,DeepPCB,4,4,"{0: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 3: 1, 0: 1, 2: 1}"
+deeppcb_13000097.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 2: 1, 0: 1, 3: 1, 1: 1}"
+deeppcb_13000098.jpg,DeepPCB,6,6,"{0: 1, 1: 1, 2: 1, 3: 1, 4: 2}","{4: 2, 2: 1, 3: 1, 0: 1, 1: 1}"
+deeppcb_13000105.jpg,DeepPCB,5,5,"{0: 2, 2: 1, 3: 2}","{3: 2, 2: 1, 0: 2}"
+deeppcb_13000108.jpg,DeepPCB,9,7,"{0: 2, 1: 3, 2: 1, 4: 2, 3: 1}","{4: 2, 2: 1, 0: 2, 3: 1, 1: 1}"
+deeppcb_13000112.jpg,DeepPCB,3,3,"{2: 2, 4: 1}","{2: 2, 4: 1}"
+deeppcb_13000113.jpg,DeepPCB,4,4,"{2: 3, 4: 1}","{4: 1, 2: 3}"
+deeppcb_13000119.jpg,DeepPCB,7,7,"{0: 2, 1: 1, 3: 2, 4: 1, 2: 1}","{4: 1, 2: 1, 3: 2, 0: 2, 1: 1}"
+deeppcb_13000127.jpg,DeepPCB,5,5,"{1: 1, 2: 2, 4: 1, 3: 1}","{4: 1, 3: 1, 2: 2, 1: 1}"
+deeppcb_13000139.jpg,DeepPCB,6,6,"{0: 1, 1: 1, 2: 2, 4: 1, 3: 1}","{4: 1, 2: 2, 3: 1, 0: 1, 1: 1}"
+deeppcb_13000142.jpg,DeepPCB,5,5,"{2: 2, 3: 2, 4: 1}","{4: 1, 3: 2, 2: 2}"
+deeppcb_13000147.jpg,DeepPCB,4,4,"{2: 1, 3: 2, 4: 1}","{4: 1, 2: 1, 3: 2}"
+deeppcb_13000156.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 2: 1, 4: 1}","{4: 1, 0: 1, 1: 1, 2: 1}"
+deeppcb_13000158.jpg,DeepPCB,4,4,"{0: 1, 2: 2, 4: 1}","{4: 1, 2: 2, 0: 1}"
+deeppcb_13000162.jpg,DeepPCB,5,5,"{0: 1, 1: 2, 2: 1, 3: 1}","{3: 1, 1: 2, 2: 1, 0: 1}"
+deeppcb_13000163.jpg,DeepPCB,3,3,"{1: 1, 3: 1, 4: 1}","{4: 1, 1: 1, 3: 1}"
+deeppcb_13000168.jpg,DeepPCB,2,2,"{2: 1, 3: 1}","{2: 1, 3: 1}"
+deeppcb_13000173.jpg,DeepPCB,6,6,"{0: 1, 3: 2, 4: 1, 2: 2}","{4: 1, 3: 2, 2: 2, 0: 1}"
+deeppcb_13000174.jpg,DeepPCB,5,4,"{0: 1, 1: 1, 4: 1, 3: 1, 2: 1}","{1: 1, 0: 1, 3: 1, 2: 1, 4: 0}"
+deeppcb_13000179.jpg,DeepPCB,3,2,"{4: 1, 0: 1, 2: 1}","{2: 1, 0: 1, 4: 0}"
+deeppcb_13000188.jpg,DeepPCB,6,6,"{0: 1, 2: 3, 3: 1, 4: 1}","{4: 1, 2: 3, 3: 1, 0: 1}"
+deeppcb_13000197.jpg,DeepPCB,5,7,"{0: 1, 1: 1, 2: 1, 3: 1, 4: 1}","{4: 2, 1: 2, 3: 1, 0: 1, 2: 1}"
+deeppcb_20085002.jpg,DeepPCB,5,5,"{4: 2, 3: 1, 2: 2}","{4: 2, 2: 2, 3: 1}"
+deeppcb_20085005.jpg,DeepPCB,7,7,"{2: 2, 3: 2, 4: 2, 1: 1}","{4: 2, 1: 1, 2: 2, 3: 2}"
+deeppcb_20085010.jpg,DeepPCB,7,7,"{1: 1, 2: 2, 3: 2, 4: 2}","{4: 2, 3: 2, 2: 2, 1: 1}"
+deeppcb_20085013.jpg,DeepPCB,4,4,"{0: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 2: 1, 3: 1, 0: 1}"
+deeppcb_20085014.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 1: 1, 2: 1, 3: 1, 0: 1}"
+deeppcb_20085017.jpg,DeepPCB,6,6,"{0: 2, 1: 2, 3: 1, 4: 1}","{4: 1, 0: 2, 1: 2, 3: 1}"
+deeppcb_20085018.jpg,DeepPCB,7,7,"{0: 2, 2: 1, 3: 1, 1: 2, 4: 1}","{4: 1, 3: 1, 1: 2, 2: 1, 0: 2}"
+deeppcb_20085028.jpg,DeepPCB,8,8,"{0: 1, 1: 2, 2: 3, 3: 1, 4: 1}","{4: 1, 2: 3, 1: 2, 0: 1, 3: 1}"
+deeppcb_20085029.jpg,DeepPCB,7,7,"{0: 2, 1: 2, 2: 2, 4: 1}","{4: 1, 2: 2, 1: 2, 0: 2}"
+deeppcb_20085057.jpg,DeepPCB,9,8,"{0: 2, 1: 4, 3: 2, 4: 1}","{4: 1, 3: 2, 1: 3, 0: 2}"
+deeppcb_20085058.jpg,DeepPCB,8,9,"{0: 2, 1: 1, 2: 2, 3: 2, 4: 1}","{1: 1, 3: 2, 4: 2, 2: 2, 0: 2}"
+deeppcb_20085064.jpg,DeepPCB,5,5,"{0: 2, 1: 2, 4: 1}","{1: 2, 4: 1, 0: 2}"
+deeppcb_20085070.jpg,DeepPCB,8,8,"{0: 1, 1: 3, 2: 3, 4: 1}","{1: 3, 2: 3, 0: 1, 4: 1}"
+deeppcb_20085074.jpg,DeepPCB,6,6,"{0: 2, 2: 2, 4: 1, 1: 1}","{4: 1, 2: 2, 1: 1, 0: 2}"
+deeppcb_20085079.jpg,DeepPCB,8,8,"{0: 3, 1: 3, 3: 2}","{3: 2, 0: 3, 1: 3}"
+deeppcb_20085080.jpg,DeepPCB,8,8,"{0: 2, 1: 1, 2: 2, 3: 2, 4: 1}","{4: 1, 3: 2, 1: 1, 2: 2, 0: 2}"
+deeppcb_20085087.jpg,DeepPCB,7,7,"{0: 2, 1: 3, 3: 1, 4: 1}","{1: 3, 3: 1, 4: 1, 0: 2}"
+deeppcb_20085097.jpg,DeepPCB,8,7,"{0: 3, 1: 2, 2: 1, 4: 1, 3: 1}","{4: 1, 2: 1, 1: 1, 0: 3, 3: 1}"
+deeppcb_20085101.jpg,DeepPCB,7,7,"{0: 1, 1: 1, 3: 2, 2: 2, 4: 1}","{4: 1, 2: 2, 1: 1, 3: 2, 0: 1}"
+deeppcb_20085105.jpg,DeepPCB,7,7,"{0: 1, 1: 2, 2: 2, 3: 2}","{1: 2, 3: 2, 2: 2, 0: 1}"
+deeppcb_20085107.jpg,DeepPCB,8,8,"{0: 1, 1: 1, 3: 2, 4: 2, 2: 2}","{4: 2, 2: 2, 3: 2, 0: 1, 1: 1}"
+deeppcb_20085113.jpg,DeepPCB,6,6,"{0: 2, 1: 1, 3: 2, 4: 1}","{4: 1, 3: 2, 1: 1, 0: 2}"
+deeppcb_20085117.jpg,DeepPCB,8,8,"{0: 3, 1: 2, 2: 1, 3: 1, 4: 1}","{4: 1, 0: 3, 1: 2, 3: 1, 2: 1}"
+deeppcb_20085120.jpg,DeepPCB,7,7,"{0: 2, 1: 1, 2: 1, 3: 2, 4: 1}","{2: 1, 3: 2, 4: 1, 0: 2, 1: 1}"
+deeppcb_20085122.jpg,DeepPCB,9,9,"{0: 2, 1: 2, 3: 2, 2: 2, 4: 1}","{4: 1, 3: 2, 2: 2, 1: 2, 0: 2}"
+deeppcb_20085123.jpg,DeepPCB,7,7,"{0: 2, 2: 2, 4: 1, 1: 2}","{4: 1, 1: 2, 0: 2, 2: 2}"
+deeppcb_20085124.jpg,DeepPCB,6,6,"{0: 1, 1: 1, 2: 2, 4: 1, 3: 1}","{4: 1, 3: 1, 2: 2, 1: 1, 0: 1}"
+deeppcb_20085128.jpg,DeepPCB,8,8,"{0: 2, 1: 2, 4: 1, 2: 3}","{4: 1, 2: 3, 1: 2, 0: 2}"
+deeppcb_20085130.jpg,DeepPCB,7,6,"{0: 1, 1: 2, 2: 2, 4: 1, 3: 1}","{4: 1, 1: 2, 2: 1, 3: 1, 0: 1}"
+deeppcb_20085133.jpg,DeepPCB,7,6,"{0: 3, 2: 1, 1: 2, 4: 1}","{4: 1, 0: 3, 2: 1, 1: 1}"
+deeppcb_20085140.jpg,DeepPCB,7,7,"{0: 2, 1: 1, 3: 1, 2: 2, 4: 1}","{4: 1, 2: 2, 0: 2, 3: 1, 1: 1}"
+deeppcb_20085148.jpg,DeepPCB,8,9,"{0: 1, 1: 3, 3: 2, 2: 1, 4: 1}","{4: 2, 2: 1, 1: 3, 3: 2, 0: 1}"
+deeppcb_20085152.jpg,DeepPCB,8,8,"{0: 1, 1: 2, 2: 2, 3: 1, 4: 2}","{4: 2, 1: 2, 3: 1, 2: 2, 0: 1}"
+deeppcb_20085156.jpg,DeepPCB,3,3,"{2: 1, 3: 1, 4: 1}","{4: 1, 3: 1, 2: 1}"
+deeppcb_20085162.jpg,DeepPCB,3,3,"{2: 1, 3: 1, 4: 1}","{3: 1, 4: 1, 2: 1}"
+deeppcb_20085167.jpg,DeepPCB,1,1,{4: 1},{4: 1}
+deeppcb_20085172.jpg,DeepPCB,6,6,"{0: 2, 3: 2, 4: 1, 1: 1}","{4: 1, 3: 2, 1: 1, 0: 2}"
+deeppcb_20085180.jpg,DeepPCB,7,7,"{0: 1, 2: 2, 3: 1, 4: 1, 1: 2}","{4: 1, 2: 2, 1: 2, 3: 1, 0: 1}"
+deeppcb_20085181.jpg,DeepPCB,7,7,"{1: 1, 0: 1, 2: 4, 4: 1}","{4: 1, 2: 4, 0: 1, 1: 1}"
+deeppcb_20085194.jpg,DeepPCB,7,6,"{0: 2, 1: 1, 2: 1, 4: 1, 3: 2}","{4: 1, 1: 1, 3: 1, 0: 2, 2: 1}"
+deeppcb_20085204.jpg,DeepPCB,6,7,"{0: 2, 1: 1, 2: 1, 3: 1, 4: 1}","{4: 2, 0: 2, 1: 1, 3: 1, 2: 1}"
+deeppcb_20085219.jpg,DeepPCB,7,7,"{0: 2, 1: 2, 2: 1, 3: 1, 4: 1}","{4: 1, 1: 2, 3: 1, 2: 1, 0: 2}"
+deeppcb_20085223.jpg,DeepPCB,9,8,"{0: 3, 1: 2, 2: 2, 3: 1, 4: 1}","{4: 1, 1: 2, 0: 3, 2: 1, 3: 1}"
+deeppcb_20085227.jpg,DeepPCB,7,6,"{0: 2, 1: 2, 3: 2, 4: 1}","{3: 1, 4: 1, 1: 2, 0: 2}"
+deeppcb_20085234.jpg,DeepPCB,6,6,"{0: 2, 1: 2, 3: 1, 4: 1}","{4: 1, 3: 1, 1: 2, 0: 2}"
+deeppcb_20085244.jpg,DeepPCB,8,7,"{0: 2, 1: 2, 3: 2, 2: 1, 4: 1}","{3: 2, 0: 2, 1: 2, 2: 1, 4: 0}"
+deeppcb_20085253.jpg,DeepPCB,7,7,"{0: 1, 1: 1, 2: 2, 3: 2, 4: 1}","{4: 1, 2: 2, 3: 2, 1: 1, 0: 1}"
+deeppcb_20085255.jpg,DeepPCB,6,6,"{0: 2, 1: 1, 2: 1, 4: 1, 3: 1}","{4: 1, 0: 2, 2: 1, 1: 1, 3: 1}"
+deeppcb_20085268.jpg,DeepPCB,8,8,"{0: 1, 2: 2, 3: 2, 1: 2, 4: 1}","{4: 1, 3: 2, 2: 2, 1: 2, 0: 1}"
+deeppcb_20085273.jpg,DeepPCB,8,8,"{0: 3, 1: 2, 2: 1, 4: 1, 3: 1}","{4: 1, 0: 3, 2: 1, 3: 1, 1: 2}"
+deeppcb_20085279.jpg,DeepPCB,7,7,"{0: 2, 1: 1, 2: 2, 3: 1, 4: 1}","{4: 1, 3: 1, 2: 2, 0: 2, 1: 1}"
+deeppcb_20085282.jpg,DeepPCB,6,6,"{0: 2, 1: 1, 3: 2, 4: 1}","{4: 1, 3: 2, 1: 1, 0: 2}"
+deeppcb_20085284.jpg,DeepPCB,6,6,"{0: 1, 1: 1, 2: 2, 3: 1, 4: 1}","{2: 2, 4: 1, 0: 1, 1: 1, 3: 1}"
+deeppcb_20085290.jpg,DeepPCB,6,6,"{0: 2, 1: 1, 2: 2, 3: 1}","{2: 2, 3: 1, 0: 2, 1: 1}"
+deeppcb_44000063.jpg,DeepPCB,8,8,"{0: 2, 1: 2, 2: 2, 3: 2}","{2: 2, 0: 2, 3: 2, 1: 2}"
+deeppcb_44000067.jpg,DeepPCB,7,7,"{0: 2, 1: 2, 2: 2, 4: 1}","{0: 2, 4: 1, 2: 2, 1: 2}"
+deeppcb_44000075.jpg,DeepPCB,7,7,"{0: 2, 1: 1, 2: 2, 3: 1, 4: 1}","{3: 1, 2: 2, 4: 1, 1: 1, 0: 2}"
+deeppcb_44000084.jpg,DeepPCB,6,6,"{0: 2, 1: 1, 2: 2, 4: 1}","{4: 1, 2: 2, 0: 2, 1: 1}"
+deeppcb_44000085.jpg,DeepPCB,8,8,"{0: 2, 1: 2, 2: 2, 3: 1, 4: 1}","{4: 1, 3: 1, 2: 2, 0: 2, 1: 2}"
+deeppcb_44000095.jpg,DeepPCB,7,7,"{0: 1, 1: 1, 2: 2, 3: 2, 4: 1}","{4: 1, 3: 2, 2: 2, 1: 1, 0: 1}"
+deeppcb_44000096.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 2: 1, 3: 1, 4: 1}","{3: 1, 4: 1, 2: 1, 0: 1, 1: 1}"
+deeppcb_44000097.jpg,DeepPCB,6,6,"{0: 1, 1: 1, 2: 2, 3: 1, 4: 1}","{4: 1, 2: 1, 3: 2, 1: 1, 0: 1}"
+deeppcb_44000102.jpg,DeepPCB,7,7,"{0: 2, 1: 1, 2: 2, 3: 1, 4: 1}","{4: 1, 2: 2, 3: 1, 0: 2, 1: 1}"
+deeppcb_44000103.jpg,DeepPCB,6,6,"{0: 1, 1: 1, 2: 2, 3: 1, 4: 1}","{4: 1, 3: 1, 2: 2, 0: 1, 1: 1}"
+deeppcb_50600010.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 2: 1, 4: 1}","{4: 1, 2: 1, 1: 1, 0: 1}"
+deeppcb_50600011.jpg,DeepPCB,4,4,"{0: 1, 2: 1, 4: 1, 3: 1}","{2: 1, 3: 1, 0: 1, 4: 1}"
+deeppcb_50600020.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 2: 1, 4: 1}","{4: 1, 0: 1, 2: 1, 1: 1}"
+deeppcb_50600021.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 2: 1, 3: 1, 4: 1}","{2: 1, 4: 1, 3: 1, 0: 1, 1: 1}"
+deeppcb_50600022.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 2: 1, 3: 1}","{2: 1, 3: 1, 0: 1, 1: 1}"
+deeppcb_50600023.jpg,DeepPCB,4,4,"{0: 1, 2: 1, 4: 1, 3: 1}","{4: 1, 0: 1, 2: 1, 3: 1}"
+deeppcb_50600035.jpg,DeepPCB,4,5,"{0: 2, 1: 1, 3: 1}","{3: 1, 0: 3, 1: 1}"
+deeppcb_77000001.jpg,DeepPCB,6,3,"{0: 1, 1: 1, 2: 2, 3: 1, 4: 1}","{4: 1, 0: 1, 3: 1, 1: 0, 2: 0}"
+deeppcb_77000010.jpg,DeepPCB,4,4,"{1: 1, 3: 1, 4: 1, 2: 1}","{4: 1, 2: 1, 1: 1, 3: 1}"
+deeppcb_77000031.jpg,DeepPCB,5,5,"{0: 2, 2: 1, 4: 2}","{4: 2, 0: 2, 2: 1}"
+deeppcb_77000035.jpg,DeepPCB,4,3,"{0: 1, 2: 3}","{2: 2, 0: 1}"
+deeppcb_77000039.jpg,DeepPCB,4,4,"{0: 1, 2: 1, 4: 1, 3: 1}","{4: 1, 0: 1, 2: 1, 3: 1}"
+deeppcb_77000040.jpg,DeepPCB,6,6,"{0: 1, 3: 3, 4: 1, 2: 1}","{4: 1, 3: 3, 2: 1, 0: 1}"
+deeppcb_77000051.jpg,DeepPCB,6,5,"{0: 1, 1: 1, 2: 1, 3: 3}","{1: 1, 2: 1, 3: 2, 0: 1}"
+deeppcb_77000054.jpg,DeepPCB,3,3,"{0: 1, 2: 1, 4: 1}","{4: 1, 2: 1, 0: 1}"
+deeppcb_77000065.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 2: 2}","{2: 2, 0: 1, 1: 1}"
+deeppcb_77000067.jpg,DeepPCB,2,2,"{2: 1, 3: 1}","{2: 1, 3: 1}"
+deeppcb_77000081.jpg,DeepPCB,5,4,"{2: 1, 3: 1, 4: 1, 0: 1, 1: 1}","{4: 1, 1: 1, 3: 1, 2: 1, 0: 0}"
+deeppcb_77000083.jpg,DeepPCB,5,5,"{0: 1, 2: 1, 4: 1, 1: 1, 3: 1}","{4: 1, 0: 1, 2: 1, 1: 1, 3: 1}"
+deeppcb_77000088.jpg,DeepPCB,5,6,"{0: 1, 2: 2, 4: 1, 3: 1}","{4: 1, 2: 2, 0: 2, 3: 1}"
+deeppcb_77000090.jpg,DeepPCB,3,3,"{0: 1, 2: 1, 3: 1}","{2: 1, 3: 1, 0: 1}"
+deeppcb_77000092.jpg,DeepPCB,5,5,"{2: 3, 4: 1, 1: 1}","{4: 1, 2: 3, 1: 1}"
+deeppcb_77000096.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 3: 1, 4: 1}","{4: 1, 1: 1, 3: 1, 0: 1}"
+deeppcb_77000099.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 2: 1, 4: 1}","{4: 1, 2: 1, 1: 1, 0: 1}"
+deeppcb_92000006.jpg,DeepPCB,5,5,"{0: 1, 2: 1, 4: 1, 3: 1, 1: 1}","{1: 1, 4: 1, 2: 1, 0: 1, 3: 1}"
+deeppcb_92000008.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 2: 1, 3: 1, 4: 1}","{4: 1, 2: 1, 1: 1, 0: 1, 3: 1}"
+deeppcb_92000010.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 3: 1, 2: 1}","{3: 1, 1: 1, 0: 1, 2: 1}"
+deeppcb_92000011.jpg,DeepPCB,4,5,"{0: 1, 2: 2, 4: 1}","{4: 1, 2: 3, 0: 1}"
+deeppcb_92000020.jpg,DeepPCB,5,5,"{0: 1, 1: 3, 3: 1}","{1: 3, 3: 1, 0: 1}"
+deeppcb_92000021.jpg,DeepPCB,4,4,"{0: 1, 3: 1, 2: 1, 4: 1}","{2: 1, 4: 1, 0: 1, 3: 1}"
+deeppcb_92000038.jpg,DeepPCB,3,3,"{0: 1, 1: 1, 2: 1}","{0: 1, 1: 1, 2: 1}"
+deeppcb_92000041.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 3: 1, 4: 1}","{4: 1, 1: 1, 0: 1, 3: 1}"
+deeppcb_92000063.jpg,DeepPCB,5,5,"{0: 1, 2: 1, 4: 2, 1: 1}","{4: 2, 2: 1, 1: 1, 0: 1}"
+deeppcb_92000067.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 4: 2, 2: 1}","{4: 2, 1: 1, 2: 1, 0: 1}"
+deeppcb_92000069.jpg,DeepPCB,5,5,"{0: 1, 1: 2, 2: 1, 3: 1}","{0: 1, 1: 2, 3: 1, 2: 1}"
+deeppcb_92000070.jpg,DeepPCB,4,4,"{0: 2, 2: 1, 3: 1}","{3: 1, 2: 1, 0: 2}"
+deeppcb_92000075.jpg,DeepPCB,6,6,"{0: 1, 2: 1, 3: 2, 4: 2}","{4: 2, 0: 1, 3: 2, 2: 1}"
+deeppcb_92000077.jpg,DeepPCB,6,6,"{0: 1, 1: 1, 2: 2, 3: 1, 4: 1}","{4: 1, 0: 1, 2: 2, 1: 1, 3: 1}"
+deeppcb_92000080.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 3: 1, 4: 1}","{0: 1, 1: 1, 3: 1, 4: 1}"
+deeppcb_92000090.jpg,DeepPCB,3,3,"{0: 1, 2: 1, 4: 1}","{2: 1, 0: 1, 4: 1}"
+deeppcb_92000091.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 2: 1, 3: 1}","{0: 1, 1: 1, 3: 1, 2: 1}"
+deeppcb_92000092.jpg,DeepPCB,5,5,"{0: 1, 2: 1, 4: 2, 3: 1}","{4: 2, 2: 1, 3: 1, 0: 1}"
+deeppcb_92000100.jpg,DeepPCB,4,4,"{0: 1, 1: 1, 3: 1, 4: 1}","{4: 1, 1: 1, 3: 1, 0: 1}"
+deeppcb_92000101.jpg,DeepPCB,6,7,"{0: 1, 1: 1, 2: 1, 3: 2, 4: 1}","{4: 1, 2: 1, 3: 3, 0: 1, 1: 1}"
+deeppcb_92000102.jpg,DeepPCB,5,5,"{0: 1, 1: 1, 2: 2, 3: 1}","{3: 1, 1: 1, 2: 2, 0: 1}"
+deeppcb_92000104.jpg,DeepPCB,5,5,"{0: 1, 2: 1, 3: 2, 4: 1}","{4: 1, 0: 1, 2: 1, 3: 2}"
+deeppcb_92000107.jpg,DeepPCB,5,5,"{0: 1, 1: 3, 4: 1}","{4: 1, 1: 3, 0: 1}"
+deeppcb_92000109.jpg,DeepPCB,3,3,"{1: 1, 2: 1, 3: 1}","{1: 1, 2: 1, 3: 1}"
+dspcbsd_0006194.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_00320.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0032227.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0032228.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0032400.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0032449.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0033428.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0034010.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_0045405.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0045406.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0047039.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0058289.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0058380.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0059118.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0061978.jpg,DsPCBSD+,2,2,{2: 2},{2: 2}
+dspcbsd_0063971.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_0065597.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0065912.jpg,DsPCBSD+,1,3,"{4: 1, 2: 0, 3: 0}","{2: 2, 3: 1, 4: 0}"
+dspcbsd_0066287.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_00664.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_0067906.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0068026.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0068066.jpg,DsPCBSD+,2,0,"{2: 1, 3: 1}","{2: 0, 3: 0}"
+dspcbsd_0068099.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0068193.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0069304.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0069320.jpg,DsPCBSD+,2,1,"{0: 1, 2: 1}","{0: 1, 2: 0}"
+dspcbsd_0075063.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0080323.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 2, 2: 0}"
+dspcbsd_0080395.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_0080458.jpg,DsPCBSD+,1,0,{1: 1},{1: 0}
+dspcbsd_0080748.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0080888.jpg,DsPCBSD+,2,1,"{2: 1, 4: 1, 0: 0}","{0: 1, 2: 0, 4: 0}"
+dspcbsd_0080957.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0100405.jpg,DsPCBSD+,1,0,{2: 1},{2: 0}
+dspcbsd_0100644.jpg,DsPCBSD+,1,1,"{0: 1, 4: 0}","{4: 1, 0: 0}"
+dspcbsd_0100647.jpg,DsPCBSD+,1,0,{2: 1},{2: 0}
+dspcbsd_0106049.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0106221.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0107357.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0107454.jpg,DsPCBSD+,2,6,"{0: 1, 2: 1, 3: 0, 4: 0}","{0: 3, 3: 1, 4: 1, 2: 1}"
+dspcbsd_0107802.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0107965.jpg,DsPCBSD+,2,2,{4: 2},{4: 2}
+dspcbsd_0150198.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0150621.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_02123.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0370637.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0373444.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0373479.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0373634.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0373938.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0374167.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0374411.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0374770.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_0375306.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0375514.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0375523.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0375763.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0375795.jpg,DsPCBSD+,1,1,"{2: 1, 0: 0}","{0: 1, 2: 0}"
+dspcbsd_0375799.jpg,DsPCBSD+,3,1,"{1: 1, 3: 2}","{1: 1, 3: 0}"
+dspcbsd_0375958.jpg,DsPCBSD+,6,5,{0: 6},{0: 5}
+dspcbsd_0375967.jpg,DsPCBSD+,5,6,{0: 5},{0: 6}
+dspcbsd_0376357.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0376495.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_0376500.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0377395.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0377446.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0377447.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0377740.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0377743.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0378114.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0378274.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0390651.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0399654.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0407180.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_0408687.jpg,DsPCBSD+,4,4,"{2: 3, 3: 1}","{2: 3, 3: 1}"
+dspcbsd_0415266.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_0417312.jpg,DsPCBSD+,2,2,{2: 2},{2: 2}
+dspcbsd_0419146.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0429098.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0431246.jpg,DsPCBSD+,2,2,{2: 2},{2: 2}
+dspcbsd_0431594.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_0432243.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_1069_data.jpg,DsPCBSD+,1,0,{1: 1},{1: 0}
+dspcbsd_11097.jpg,DsPCBSD+,3,3,"{2: 1, 0: 2}","{0: 2, 2: 1}"
+dspcbsd_1288_data.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_1337_data.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_1341_data.jpg,DsPCBSD+,1,0,{1: 1},{1: 0}
+dspcbsd_1350_data.jpg,DsPCBSD+,2,2,{1: 2},{1: 2}
+dspcbsd_14066.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_1466_data.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_2199_data.jpg,DsPCBSD+,5,9,{1: 5},{1: 9}
+dspcbsd_2373_data.jpg,DsPCBSD+,8,13,{1: 8},{1: 13}
+dspcbsd_30782.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_54642.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_930_data.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_939_data.jpg,DsPCBSD+,4,3,"{1: 1, 3: 2, 2: 1}","{1: 2, 2: 1, 3: 0}"
+dspcbsd_949_data.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_956_data.jpg,DsPCBSD+,1,0,{1: 1},{1: 0}
+dspcbsd_E_000935.jpg,DsPCBSD+,7,7,"{1: 1, 3: 6}","{1: 1, 3: 6}"
+dspcbsd_E_001369.jpg,DsPCBSD+,2,0,"{4: 1, 3: 1}","{3: 0, 4: 0}"
+dspcbsd_E_001453.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_E_001456.jpg,DsPCBSD+,4,4,"{1: 2, 3: 1, 2: 1, 0: 0}","{1: 2, 0: 1, 2: 1, 3: 0}"
+dspcbsd_E_001463.jpg,DsPCBSD+,2,1,"{1: 1, 3: 1}","{1: 1, 3: 0}"
+dspcbsd_E_001484.jpg,DsPCBSD+,4,3,"{1: 3, 3: 1}","{1: 2, 3: 1}"
+dspcbsd_E_003305.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003335.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_E_003336.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003337.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003338.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_E_003341.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003347.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003352.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003356.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{0: 1, 2: 1}"
+dspcbsd_E_003357.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003392.jpg,DsPCBSD+,1,1,"{0: 1, 4: 0}","{4: 1, 0: 0}"
+dspcbsd_E_003414.jpg,DsPCBSD+,4,4,"{0: 2, 2: 2}","{0: 2, 2: 2}"
+dspcbsd_E_003418.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003434.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003443.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003463.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003464.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003481.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003486.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_E_003495.jpg,DsPCBSD+,2,3,{0: 2},{0: 3}
+dspcbsd_E_003496.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_E_003498.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003499.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003501.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003518.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003523.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003525.jpg,DsPCBSD+,3,3,{0: 3},{0: 3}
+dspcbsd_E_003540.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003542.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003545.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{0: 1, 2: 1}"
+dspcbsd_E_003546.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003551.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003568.jpg,DsPCBSD+,4,3,"{0: 3, 2: 1}","{0: 3, 2: 0}"
+dspcbsd_E_003585.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003623.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003634.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003644.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003659.jpg,DsPCBSD+,1,2,{0: 1},{0: 2}
+dspcbsd_E_003670.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_003786.jpg,DsPCBSD+,4,2,"{2: 3, 0: 1}","{0: 1, 2: 1}"
+dspcbsd_E_004079.jpg,DsPCBSD+,4,3,"{0: 1, 2: 3}","{2: 3, 0: 0}"
+dspcbsd_E_004096.jpg,DsPCBSD+,1,2,"{2: 1, 0: 0}","{2: 1, 0: 1}"
+dspcbsd_E_004382.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_E_005921.jpg,DsPCBSD+,3,0,"{3: 2, 1: 1}","{1: 0, 3: 0}"
+dspcbsd_E_006187.jpg,DsPCBSD+,1,1,"{2: 1, 0: 0}","{0: 1, 2: 0}"
+dspcbsd_E_007626.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_E_008739.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_010377.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_E_012616.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10000057.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10001733.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10002432.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_S_10003512.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10004896.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10005299.jpg,DsPCBSD+,3,3,"{0: 2, 2: 1}","{0: 2, 2: 1}"
+dspcbsd_S_10008030.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10010082.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10010505.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10010745.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10012233.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10014595.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10015021.jpg,DsPCBSD+,1,2,"{2: 1, 0: 0}","{0: 1, 2: 1}"
+dspcbsd_S_10016039.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10028250.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10029106.jpg,DsPCBSD+,4,3,"{2: 2, 0: 2}","{0: 1, 2: 2}"
+dspcbsd_S_10029348.jpg,DsPCBSD+,2,2,"{2: 1, 0: 1, 4: 0}","{2: 1, 4: 1, 0: 0}"
+dspcbsd_S_10036031.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10036051.jpg,DsPCBSD+,1,0,{2: 1},{2: 0}
+dspcbsd_S_10036531.jpg,DsPCBSD+,4,4,"{4: 1, 2: 1, 3: 2}","{4: 1, 2: 1, 3: 2}"
+dspcbsd_S_10036734.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10046164.jpg,DsPCBSD+,5,7,"{1: 1, 3: 3, 2: 1}","{1: 3, 2: 2, 3: 2}"
+dspcbsd_S_10059385.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10059447.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10059466.jpg,DsPCBSD+,1,7,{4: 1},{4: 7}
+dspcbsd_S_10060761.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10067905.jpg,DsPCBSD+,1,0,{2: 1},{2: 0}
+dspcbsd_S_10080186.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10096816.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10097062.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10097169.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10097282.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10097562.jpg,DsPCBSD+,2,2,"{2: 1, 3: 1}","{2: 1, 3: 1}"
+dspcbsd_S_10099059.jpg,DsPCBSD+,2,1,"{2: 1, 3: 1}","{2: 1, 3: 0}"
+dspcbsd_S_10100440.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10100962.jpg,DsPCBSD+,3,3,"{1: 1, 2: 2}","{1: 2, 2: 1}"
+dspcbsd_S_10101241.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10101439.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10101970.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_10105470.jpg,DsPCBSD+,3,2,"{3: 2, 4: 1}","{3: 2, 4: 0}"
+dspcbsd_S_10107295.jpg,DsPCBSD+,2,1,"{2: 1, 3: 1}","{2: 1, 3: 0}"
+dspcbsd_S_10117761.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_10140798.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10141984.jpg,DsPCBSD+,2,2,"{2: 1, 0: 1}","{2: 1, 0: 1}"
+dspcbsd_S_10148631.jpg,DsPCBSD+,2,2,{2: 2},{2: 2}
+dspcbsd_S_10148951.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10149412.jpg,DsPCBSD+,3,2,"{0: 1, 3: 2}","{0: 1, 3: 1}"
+dspcbsd_S_10149722.jpg,DsPCBSD+,3,2,"{0: 1, 2: 2}","{0: 1, 2: 1}"
+dspcbsd_S_10157137.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10165390.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10167807.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10173647.jpg,DsPCBSD+,1,0,{0: 1},{0: 0}
+dspcbsd_S_10193394.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10193617.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10210179.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10215454.jpg,DsPCBSD+,3,1,{2: 3},{2: 1}
+dspcbsd_S_10216073.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10221635.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10242451.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10253721.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_10254665.jpg,DsPCBSD+,3,1,{2: 3},{2: 1}
+dspcbsd_S_10277289.jpg,DsPCBSD+,3,2,"{0: 1, 2: 1, 3: 1}","{0: 1, 2: 1, 3: 0}"
+dspcbsd_S_10279598.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10279609.jpg,DsPCBSD+,3,2,"{2: 2, 0: 1}","{2: 1, 0: 1}"
+dspcbsd_S_10282343.jpg,DsPCBSD+,2,3,{4: 2},{4: 3}
+dspcbsd_S_10289526.jpg,DsPCBSD+,1,1,"{2: 1, 0: 0}","{0: 1, 2: 0}"
+dspcbsd_S_10292388.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10292569.jpg,DsPCBSD+,5,4,"{2: 5, 0: 0}","{2: 3, 0: 1}"
+dspcbsd_S_10293255.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10293596.jpg,DsPCBSD+,2,2,"{3: 1, 2: 1}","{2: 1, 3: 1}"
+dspcbsd_S_10294812.jpg,DsPCBSD+,6,2,{2: 6},{2: 2}
+dspcbsd_S_10296552.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10296553.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10297399.jpg,DsPCBSD+,3,2,"{4: 2, 3: 1}","{3: 2, 4: 0}"
+dspcbsd_S_10299593.jpg,DsPCBSD+,2,1,"{4: 1, 3: 1}","{3: 1, 4: 0}"
+dspcbsd_S_10302257.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10304507.jpg,DsPCBSD+,4,3,"{4: 1, 3: 3}","{3: 2, 4: 1}"
+dspcbsd_S_10305239.jpg,DsPCBSD+,4,3,{4: 4},{4: 3}
+dspcbsd_S_10305905.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_S_10306818.jpg,DsPCBSD+,2,2,{4: 2},{4: 2}
+dspcbsd_S_10307954.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10308540.jpg,DsPCBSD+,3,3,"{3: 2, 4: 1}","{3: 3, 4: 0}"
+dspcbsd_S_10309175.jpg,DsPCBSD+,2,1,"{2: 1, 4: 1}","{2: 1, 4: 0}"
+dspcbsd_S_10309209.jpg,DsPCBSD+,1,1,"{2: 1, 1: 0}","{1: 1, 2: 0}"
+dspcbsd_S_10309273.jpg,DsPCBSD+,1,3,{2: 1},{2: 3}
+dspcbsd_S_10309901.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10310125.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10310149.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10310253.jpg,DsPCBSD+,2,2,"{2: 1, 0: 1}","{2: 1, 0: 1}"
+dspcbsd_S_10310496.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10310550.jpg,DsPCBSD+,4,2,"{4: 2, 3: 2}","{4: 2, 3: 0}"
+dspcbsd_S_10310655.jpg,DsPCBSD+,2,1,"{4: 1, 3: 1}","{4: 1, 3: 0}"
+dspcbsd_S_10310744.jpg,DsPCBSD+,5,3,"{4: 4, 3: 1}","{4: 3, 3: 0}"
+dspcbsd_S_10310853.jpg,DsPCBSD+,2,2,{4: 2},{4: 2}
+dspcbsd_S_10310878.jpg,DsPCBSD+,3,4,"{3: 2, 4: 1}","{4: 2, 3: 2}"
+dspcbsd_S_10311377.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10311738.jpg,DsPCBSD+,2,3,"{4: 1, 3: 1}","{3: 2, 4: 1}"
+dspcbsd_S_10311760.jpg,DsPCBSD+,4,4,"{4: 2, 3: 2}","{3: 3, 4: 1}"
+dspcbsd_S_10311810.jpg,DsPCBSD+,4,3,"{4: 3, 3: 1}","{4: 3, 3: 0}"
+dspcbsd_S_10311855.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10312029.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10312622.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10313011.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10329954.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10331183.jpg,DsPCBSD+,6,4,"{4: 1, 3: 5, 2: 0}","{4: 1, 2: 1, 3: 2}"
+dspcbsd_S_10331194.jpg,DsPCBSD+,1,2,{4: 1},{4: 2}
+dspcbsd_S_10331496.jpg,DsPCBSD+,4,4,{4: 4},{4: 4}
+dspcbsd_S_10337472.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10339875.jpg,DsPCBSD+,2,3,"{1: 1, 4: 1, 3: 0}","{4: 1, 1: 1, 3: 1}"
+dspcbsd_S_10339881.jpg,DsPCBSD+,3,5,"{3: 2, 1: 1, 4: 0}","{3: 3, 1: 1, 4: 1}"
+dspcbsd_S_10340405.jpg,DsPCBSD+,2,1,"{4: 1, 3: 1}","{4: 1, 3: 0}"
+dspcbsd_S_10340619.jpg,DsPCBSD+,3,1,"{4: 1, 3: 2}","{4: 1, 3: 0}"
+dspcbsd_S_10340697.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10340756.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10347004.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10347062.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10347086.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_S_10347168.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_S_10353984.jpg,DsPCBSD+,2,1,{2: 2},{2: 1}
+dspcbsd_S_10360799.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10369739.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10369743.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10369773.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10369780.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_S_10369868.jpg,DsPCBSD+,4,4,{4: 4},{4: 4}
+dspcbsd_S_10370075.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{0: 1, 2: 1}"
+dspcbsd_S_10376920.jpg,DsPCBSD+,2,2,"{2: 1, 0: 1}","{2: 1, 0: 1}"
+dspcbsd_S_10377021.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10377113.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_S_10377353.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10377414.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_S_10377611.jpg,DsPCBSD+,2,1,"{0: 1, 2: 1}","{0: 1, 2: 0}"
+dspcbsd_S_10377619.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10377815.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_10377982.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10378025.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10378101.jpg,DsPCBSD+,2,2,{2: 2},{2: 2}
+dspcbsd_S_10379322.jpg,DsPCBSD+,2,1,"{1: 1, 2: 1}","{1: 1, 2: 0}"
+dspcbsd_S_10386842.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10389979.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_10396689.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10396757.jpg,DsPCBSD+,3,3,"{0: 2, 2: 1}","{0: 2, 2: 1}"
+dspcbsd_S_10397209.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10416749.jpg,DsPCBSD+,1,2,{0: 1},{0: 2}
+dspcbsd_S_10416780.jpg,DsPCBSD+,3,3,"{2: 2, 0: 1}","{0: 1, 2: 2}"
+dspcbsd_S_10428841.jpg,DsPCBSD+,2,4,"{2: 1, 0: 1, 4: 0}","{2: 1, 4: 1, 0: 2}"
+dspcbsd_S_10428880.jpg,DsPCBSD+,3,1,"{4: 1, 0: 1, 2: 1}","{0: 1, 2: 0, 4: 0}"
+dspcbsd_S_10428881.jpg,DsPCBSD+,3,4,"{0: 2, 4: 1}","{0: 3, 4: 1}"
+dspcbsd_S_10428883.jpg,DsPCBSD+,1,2,"{0: 1, 4: 0}","{4: 1, 0: 1}"
+dspcbsd_S_10428892.jpg,DsPCBSD+,3,3,"{0: 2, 4: 1}","{0: 2, 4: 1}"
+dspcbsd_S_10428894.jpg,DsPCBSD+,2,2,"{2: 1, 0: 1}","{0: 1, 2: 1}"
+dspcbsd_S_10428895.jpg,DsPCBSD+,2,2,"{4: 1, 0: 1}","{0: 1, 4: 1}"
+dspcbsd_S_10428902.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_S_10428903.jpg,DsPCBSD+,3,3,"{0: 1, 2: 1, 3: 1}","{0: 1, 2: 2, 3: 0}"
+dspcbsd_S_10428909.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10428910.jpg,DsPCBSD+,3,3,"{0: 1, 4: 1, 2: 1}","{0: 2, 2: 1, 4: 0}"
+dspcbsd_S_10428952.jpg,DsPCBSD+,2,2,{4: 2},{4: 2}
+dspcbsd_S_10433105.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_10433109.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_S_10434012.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10436259.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10466760.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_10469200.jpg,DsPCBSD+,3,2,"{0: 1, 4: 1, 2: 1}","{0: 1, 4: 1, 2: 0}"
+dspcbsd_S_10469224.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_S_10472174.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_10477876.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11001626.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11001650.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11004774.jpg,DsPCBSD+,4,4,"{3: 2, 1: 2}","{1: 2, 3: 2}"
+dspcbsd_S_11004843.jpg,DsPCBSD+,3,2,{2: 3},{2: 2}
+dspcbsd_S_11005081.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11005547.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11006634.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11006753.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11007294.jpg,DsPCBSD+,2,2,{2: 2},{2: 2}
+dspcbsd_S_11007607.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11008543.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11015173.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11016720.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11018125.jpg,DsPCBSD+,3,3,{2: 3},{2: 3}
+dspcbsd_S_11021923.jpg,DsPCBSD+,1,2,"{2: 1, 3: 0}","{3: 1, 2: 1}"
+dspcbsd_S_11022154.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11022157.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11023280.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11023606.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11023911.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11024211.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11024294.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11024622.jpg,DsPCBSD+,1,2,{2: 1},{2: 2}
+dspcbsd_S_11024974.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11025020.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11025174.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11030443.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_S_11030476.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11030840.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11031629.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11031696.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11031956.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11032471.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11033109.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11033147.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11033388.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11033390.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11033477.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11035810.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11036378.jpg,DsPCBSD+,4,2,"{4: 1, 3: 3, 1: 0}","{4: 1, 1: 1, 3: 0}"
+dspcbsd_S_11041567.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11041732.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11042778.jpg,DsPCBSD+,4,2,"{0: 1, 3: 3}","{0: 1, 3: 1}"
+dspcbsd_S_11043969.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11044894.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11044995.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11047139.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11047188.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11047357.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11047359.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11048087.jpg,DsPCBSD+,1,1,"{0: 1, 4: 0}","{4: 1, 0: 0}"
+dspcbsd_S_11048363.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11049493.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11050116.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11050164.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11080394.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11080818.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11082706.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11082720.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11082820.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11083121.jpg,DsPCBSD+,1,3,"{2: 1, 0: 0, 4: 0}","{2: 1, 4: 1, 0: 1}"
+dspcbsd_S_11083475.jpg,DsPCBSD+,4,2,"{4: 1, 3: 3}","{4: 1, 3: 1}"
+dspcbsd_S_11083502.jpg,DsPCBSD+,9,4,"{3: 8, 2: 1}","{3: 4, 2: 0}"
+dspcbsd_S_11086699.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11106717.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11127976.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_S_11153257.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11154034.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11155501.jpg,DsPCBSD+,1,2,"{1: 1, 0: 0}","{1: 1, 0: 1}"
+dspcbsd_S_11158088.jpg,DsPCBSD+,5,3,"{1: 1, 3: 4}","{1: 1, 3: 2}"
+dspcbsd_S_11158222.jpg,DsPCBSD+,3,0,"{1: 1, 3: 2}","{1: 0, 3: 0}"
+dspcbsd_S_11158420.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11180548.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11185099.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_S_11189655.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11192514.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11197763.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_S_11222066.jpg,DsPCBSD+,2,1,"{2: 1, 0: 1}","{2: 1, 0: 0}"
+dspcbsd_S_11222632.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11232355.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11232362.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11232699.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_11232700.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11236249.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11243959.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11300917.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_S_11350298.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11351046.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11369723.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11372095.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11379016.jpg,DsPCBSD+,5,3,{4: 5},{4: 3}
+dspcbsd_S_11379023.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11379085.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11379129.jpg,DsPCBSD+,3,2,{4: 3},{4: 2}
+dspcbsd_S_11379359.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11379552.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11462350.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11462538.jpg,DsPCBSD+,3,2,"{2: 2, 0: 1}","{0: 1, 2: 1}"
+dspcbsd_S_11462558.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11462588.jpg,DsPCBSD+,3,3,"{4: 1, 0: 2, 2: 0}","{0: 1, 2: 1, 4: 1}"
+dspcbsd_S_11462596.jpg,DsPCBSD+,3,2,{2: 3},{2: 2}
+dspcbsd_S_11462599.jpg,DsPCBSD+,2,1,"{0: 1, 4: 1}","{0: 1, 4: 0}"
+dspcbsd_S_11462607.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11462621.jpg,DsPCBSD+,4,5,"{4: 2, 0: 2, 2: 0}","{0: 2, 4: 2, 2: 1}"
+dspcbsd_S_11462630.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{0: 1, 2: 1}"
+dspcbsd_S_11462645.jpg,DsPCBSD+,2,1,"{0: 1, 2: 1}","{0: 1, 2: 0}"
+dspcbsd_S_11462659.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{0: 1, 2: 1}"
+dspcbsd_S_11462675.jpg,DsPCBSD+,2,2,"{4: 1, 0: 1, 2: 0}","{2: 1, 4: 1, 0: 0}"
+dspcbsd_S_11462676.jpg,DsPCBSD+,4,3,"{0: 3, 4: 1}","{0: 2, 4: 1}"
+dspcbsd_S_11462685.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11462695.jpg,DsPCBSD+,3,3,"{0: 2, 4: 1}","{0: 2, 4: 1}"
+dspcbsd_S_11462715.jpg,DsPCBSD+,2,2,"{2: 1, 0: 1}","{0: 1, 2: 1}"
+dspcbsd_S_11462740.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_S_11462745.jpg,DsPCBSD+,3,3,"{0: 1, 4: 1, 2: 1}","{0: 1, 2: 1, 4: 1}"
+dspcbsd_S_11462753.jpg,DsPCBSD+,6,4,"{0: 3, 4: 2, 2: 1}","{0: 3, 2: 1, 4: 0}"
+dspcbsd_S_11462755.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11462759.jpg,DsPCBSD+,2,1,"{0: 1, 2: 1}","{0: 1, 2: 0}"
+dspcbsd_S_11462764.jpg,DsPCBSD+,3,3,"{0: 1, 4: 1, 2: 1}","{2: 1, 0: 1, 4: 1}"
+dspcbsd_S_11462826.jpg,DsPCBSD+,3,5,"{0: 1, 2: 2, 4: 0}","{0: 3, 2: 1, 4: 1}"
+dspcbsd_S_11462836.jpg,DsPCBSD+,2,2,{2: 2},{2: 2}
+dspcbsd_S_11462858.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11462863.jpg,DsPCBSD+,2,1,"{0: 1, 2: 1}","{0: 1, 2: 0}"
+dspcbsd_S_11462894.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11462907.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11462908.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11462910.jpg,DsPCBSD+,2,3,"{0: 1, 2: 1}","{2: 1, 0: 2}"
+dspcbsd_S_11462939.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{0: 1, 2: 1}"
+dspcbsd_S_11462945.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11462968.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_S_11462975.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11462982.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11463013.jpg,DsPCBSD+,2,3,"{0: 1, 2: 1}","{0: 2, 2: 1}"
+dspcbsd_S_11463023.jpg,DsPCBSD+,3,3,"{0: 1, 2: 1, 4: 1}","{0: 1, 2: 1, 4: 1}"
+dspcbsd_S_11463051.jpg,DsPCBSD+,4,3,"{0: 2, 2: 2}","{0: 2, 2: 1}"
+dspcbsd_S_11463073.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11463079.jpg,DsPCBSD+,2,4,"{0: 1, 2: 1}","{0: 1, 2: 3}"
+dspcbsd_S_11463080.jpg,DsPCBSD+,2,2,"{0: 2, 2: 0}","{0: 1, 2: 1}"
+dspcbsd_S_11463088.jpg,DsPCBSD+,2,2,"{4: 1, 0: 1}","{4: 1, 0: 1}"
+dspcbsd_S_11463090.jpg,DsPCBSD+,3,3,"{0: 2, 4: 1}","{0: 2, 4: 1}"
+dspcbsd_S_11463101.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{0: 1, 2: 1}"
+dspcbsd_S_11463107.jpg,DsPCBSD+,3,3,{2: 3},{2: 3}
+dspcbsd_S_11463126.jpg,DsPCBSD+,4,5,"{0: 2, 2: 1, 4: 1}","{0: 2, 2: 2, 4: 1}"
+dspcbsd_S_11463151.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11463156.jpg,DsPCBSD+,1,2,{0: 1},{0: 2}
+dspcbsd_S_11463160.jpg,DsPCBSD+,3,2,"{1: 1, 0: 2}","{0: 1, 1: 1}"
+dspcbsd_S_11463161.jpg,DsPCBSD+,4,2,"{0: 2, 4: 2}","{0: 1, 4: 1}"
+dspcbsd_S_11463175.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11463176.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11463215.jpg,DsPCBSD+,4,1,"{0: 1, 2: 3}","{0: 1, 2: 0}"
+dspcbsd_S_11463242.jpg,DsPCBSD+,2,2,"{0: 1, 2: 1}","{2: 2, 0: 0}"
+dspcbsd_S_11463283.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11463286.jpg,DsPCBSD+,3,3,"{4: 1, 0: 1, 2: 1}","{0: 2, 4: 1, 2: 0}"
+dspcbsd_S_11463312.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11463330.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11463334.jpg,DsPCBSD+,3,3,"{0: 2, 3: 1}","{0: 3, 3: 0}"
+dspcbsd_S_11463345.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11463374.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11463395.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11463402.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11463410.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_S_11463507.jpg,DsPCBSD+,2,2,{2: 2},{2: 2}
+dspcbsd_S_11463522.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11463538.jpg,DsPCBSD+,5,5,"{4: 2, 0: 2, 2: 1}","{0: 3, 2: 1, 4: 1}"
+dspcbsd_S_11463545.jpg,DsPCBSD+,2,2,{0: 2},{0: 2}
+dspcbsd_S_11463589.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11463607.jpg,DsPCBSD+,3,3,{0: 3},{0: 3}
+dspcbsd_S_11463621.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11463741.jpg,DsPCBSD+,3,3,"{1: 1, 0: 1, 2: 1}","{1: 1, 0: 1, 2: 1}"
+dspcbsd_S_11463744.jpg,DsPCBSD+,1,2,{0: 1},{0: 2}
+dspcbsd_S_11487770.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11504961.jpg,DsPCBSD+,1,1,"{4: 1, 3: 0}","{3: 1, 4: 0}"
+dspcbsd_S_11525958.jpg,DsPCBSD+,2,3,"{2: 2, 4: 0}","{2: 2, 4: 1}"
+dspcbsd_S_11577228.jpg,DsPCBSD+,1,1,"{2: 1, 0: 0}","{0: 1, 2: 0}"
+dspcbsd_S_11605608.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11624243.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11625850.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11625909.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11625930.jpg,DsPCBSD+,3,3,"{0: 2, 2: 1}","{0: 2, 2: 1}"
+dspcbsd_S_11625936.jpg,DsPCBSD+,1,2,{0: 1},{0: 2}
+dspcbsd_S_11625937.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11625939.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{0: 1, 2: 1}"
+dspcbsd_S_11625941.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11625948.jpg,DsPCBSD+,1,3,"{0: 1, 4: 0}","{0: 2, 4: 1}"
+dspcbsd_S_11625957.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11626262.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_11626264.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11626375.jpg,DsPCBSD+,2,2,"{2: 1, 4: 1}","{2: 1, 4: 1}"
+dspcbsd_S_11626597.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11626602.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11626639.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11631644.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11631730.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11632190.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11652464.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11759519.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11759526.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11759530.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11760871.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{2: 2, 0: 0}"
+dspcbsd_S_11761060.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11761097.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_11762934.jpg,DsPCBSD+,3,1,"{3: 2, 2: 1, 1: 0}","{1: 1, 2: 0, 3: 0}"
+dspcbsd_S_11763249.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11764678.jpg,DsPCBSD+,2,1,"{3: 1, 1: 1}","{1: 1, 3: 0}"
+dspcbsd_S_11765272.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_S_11766623.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11767848.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11769587.jpg,DsPCBSD+,1,0,{2: 1},{2: 0}
+dspcbsd_S_11833221.jpg,DsPCBSD+,5,2,"{3: 4, 1: 1}","{1: 1, 3: 1}"
+dspcbsd_S_11833223.jpg,DsPCBSD+,3,2,"{1: 2, 3: 1}","{1: 2, 3: 0}"
+dspcbsd_S_11833233.jpg,DsPCBSD+,2,1,"{1: 1, 3: 1}","{1: 1, 3: 0}"
+dspcbsd_S_11833234.jpg,DsPCBSD+,2,2,"{1: 1, 3: 1}","{1: 2, 3: 0}"
+dspcbsd_S_11833252.jpg,DsPCBSD+,11,14,"{1: 1, 3: 10}","{3: 13, 1: 1}"
+dspcbsd_S_11833473.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_11833590.jpg,DsPCBSD+,5,6,"{3: 4, 1: 1}","{3: 4, 1: 2}"
+dspcbsd_S_11833614.jpg,DsPCBSD+,3,3,{1: 3},{1: 3}
+dspcbsd_S_11833617.jpg,DsPCBSD+,3,3,"{1: 2, 3: 1}","{1: 2, 3: 1}"
+dspcbsd_S_11833618.jpg,DsPCBSD+,3,3,"{1: 2, 3: 1}","{1: 2, 3: 1}"
+dspcbsd_S_11833625.jpg,DsPCBSD+,6,5,"{3: 5, 1: 1}","{3: 5, 1: 0}"
+dspcbsd_S_11833638.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_11833642.jpg,DsPCBSD+,8,10,"{1: 3, 3: 5}","{1: 2, 3: 8}"
+dspcbsd_S_11833666.jpg,DsPCBSD+,3,3,"{1: 1, 3: 1, 4: 1}","{1: 2, 3: 1, 4: 0}"
+dspcbsd_S_11833680.jpg,DsPCBSD+,4,4,"{3: 3, 1: 1}","{1: 1, 3: 3}"
+dspcbsd_S_11833683.jpg,DsPCBSD+,5,5,"{1: 1, 3: 3, 4: 1}","{1: 2, 3: 3, 4: 0}"
+dspcbsd_S_11833704.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_11833713.jpg,DsPCBSD+,3,1,"{1: 1, 3: 2}","{1: 1, 3: 0}"
+dspcbsd_S_11833726.jpg,DsPCBSD+,6,7,"{1: 2, 3: 4}","{1: 3, 3: 4}"
+dspcbsd_S_11833751.jpg,DsPCBSD+,7,5,"{3: 6, 1: 1}","{3: 4, 1: 1}"
+dspcbsd_S_11833764.jpg,DsPCBSD+,7,7,"{1: 1, 3: 6}","{1: 1, 3: 6}"
+dspcbsd_S_11833846.jpg,DsPCBSD+,4,5,"{1: 4, 3: 0}","{1: 4, 3: 1}"
+dspcbsd_S_11833854.jpg,DsPCBSD+,4,4,"{1: 1, 3: 3}","{3: 3, 1: 1}"
+dspcbsd_S_11833856.jpg,DsPCBSD+,7,6,"{1: 1, 3: 5, 4: 1}","{3: 4, 1: 1, 4: 1}"
+dspcbsd_S_11833866.jpg,DsPCBSD+,4,3,"{1: 2, 3: 2}","{1: 2, 3: 1}"
+dspcbsd_S_11833935.jpg,DsPCBSD+,8,4,"{1: 4, 3: 4}","{1: 3, 3: 1}"
+dspcbsd_S_11834029.jpg,DsPCBSD+,2,3,{1: 2},{1: 3}
+dspcbsd_S_11834036.jpg,DsPCBSD+,1,1,{1: 1},{1: 1}
+dspcbsd_S_11834065.jpg,DsPCBSD+,2,2,{1: 2},{1: 2}
+dspcbsd_S_11834069.jpg,DsPCBSD+,2,1,{1: 2},{1: 1}
+dspcbsd_S_11834072.jpg,DsPCBSD+,5,2,"{1: 2, 3: 3}","{1: 2, 3: 0}"
+dspcbsd_S_11841383.jpg,DsPCBSD+,7,7,"{1: 2, 3: 5}","{1: 3, 3: 4}"
+dspcbsd_S_11841529.jpg,DsPCBSD+,8,8,"{3: 6, 1: 2}","{1: 2, 3: 6}"
+dspcbsd_S_11841571.jpg,DsPCBSD+,8,6,"{3: 6, 1: 2}","{1: 2, 3: 4}"
+dspcbsd_S_11841580.jpg,DsPCBSD+,11,11,"{1: 1, 3: 10}","{1: 1, 3: 10}"
+dspcbsd_S_11842193.jpg,DsPCBSD+,6,3,"{1: 1, 3: 5}","{1: 1, 3: 2}"
+dspcbsd_S_11842733.jpg,DsPCBSD+,3,3,"{1: 2, 3: 1}","{1: 2, 3: 1}"
+dspcbsd_S_11844946.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11845483.jpg,DsPCBSD+,3,3,"{3: 1, 1: 2}","{1: 2, 3: 1}"
+dspcbsd_S_11845509.jpg,DsPCBSD+,12,11,"{3: 11, 1: 1}","{1: 2, 3: 9}"
+dspcbsd_S_11845538.jpg,DsPCBSD+,15,16,"{1: 1, 4: 1, 3: 13}","{3: 13, 1: 2, 4: 1}"
+dspcbsd_S_11846318.jpg,DsPCBSD+,6,7,"{1: 3, 3: 3}","{1: 3, 3: 4}"
+dspcbsd_S_11846325.jpg,DsPCBSD+,7,7,"{3: 6, 1: 1}","{1: 1, 3: 6}"
+dspcbsd_S_11846715.jpg,DsPCBSD+,2,2,{1: 2},{1: 2}
+dspcbsd_S_11846750.jpg,DsPCBSD+,8,6,"{1: 5, 3: 3}","{1: 5, 3: 1}"
+dspcbsd_S_11846831.jpg,DsPCBSD+,11,13,"{3: 10, 1: 1}","{1: 1, 3: 12}"
+dspcbsd_S_11850308.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11851325.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11853647.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_S_11854180.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11861651.jpg,DsPCBSD+,1,1,"{2: 1, 0: 0}","{0: 1, 2: 0}"
+dspcbsd_S_11864153.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11869915.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11883069.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11917577.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11918304.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11920421.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_11921482.jpg,DsPCBSD+,2,1,{2: 2},{2: 1}
+dspcbsd_S_11922855.jpg,DsPCBSD+,4,2,{2: 4},{2: 2}
+dspcbsd_S_11925025.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_11944965.jpg,DsPCBSD+,1,4,"{2: 1, 0: 0, 1: 0}","{0: 2, 1: 1, 2: 1}"
+dspcbsd_S_11948266.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12066129.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12074117.jpg,DsPCBSD+,2,1,"{4: 1, 2: 1}","{4: 1, 2: 0}"
+dspcbsd_S_12082890.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{0: 1, 2: 1}"
+dspcbsd_S_12083927.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12084489.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12084494.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12084596.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12084831.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12085584.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12085666.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12090569.jpg,DsPCBSD+,1,2,"{1: 1, 2: 0, 3: 0}","{2: 1, 3: 1, 1: 0}"
+dspcbsd_S_12092851.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12093662.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12095288.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12096474.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12096545.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12096547.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12102033.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12103855.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12157814.jpg,DsPCBSD+,1,0,{2: 1},{2: 0}
+dspcbsd_S_12157836.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12159852.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12160105.jpg,DsPCBSD+,1,1,"{2: 1, 4: 0}","{4: 1, 2: 0}"
+dspcbsd_S_12160115.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12160865.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12161091.jpg,DsPCBSD+,2,2,{4: 2},{4: 2}
+dspcbsd_S_12161092.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12210378.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12214065.jpg,DsPCBSD+,2,2,"{4: 1, 2: 1}","{4: 2, 2: 0}"
+dspcbsd_S_12214109.jpg,DsPCBSD+,1,2,"{0: 1, 4: 0}","{0: 1, 4: 1}"
+dspcbsd_S_12214230.jpg,DsPCBSD+,3,3,{4: 3},{4: 3}
+dspcbsd_S_12215164.jpg,DsPCBSD+,2,1,{4: 2},{4: 1}
+dspcbsd_S_12220772.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12236688.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12236747.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12236852.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12236958.jpg,DsPCBSD+,1,2,"{4: 1, 2: 0}","{4: 1, 2: 1}"
+dspcbsd_S_12239468.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12364277.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12365932.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12365955.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_S_12367709.jpg,DsPCBSD+,2,2,"{0: 1, 4: 1, 2: 0}","{2: 1, 0: 1, 4: 0}"
+dspcbsd_S_12368711.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12368892.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12369135.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12369938.jpg,DsPCBSD+,2,2,{2: 2},{2: 2}
+dspcbsd_S_12370490.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12370689.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12394109.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12408563.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12415912.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12415938.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12451198.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12451686.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12454519.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12454954.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12459545.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12462635.jpg,DsPCBSD+,2,1,"{1: 1, 3: 1}","{1: 1, 3: 0}"
+dspcbsd_S_12462882.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12462935.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12462960.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12462991.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12468534.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12468680.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12486529.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_S_12487289.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12511198.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12511199.jpg,DsPCBSD+,2,2,"{4: 1, 2: 1}","{2: 2, 4: 0}"
+dspcbsd_S_12599629.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12600115.jpg,DsPCBSD+,3,2,"{3: 2, 4: 1}","{3: 1, 4: 1}"
+dspcbsd_S_12600812.jpg,DsPCBSD+,2,2,"{3: 1, 2: 1}","{2: 1, 3: 1}"
+dspcbsd_S_12601452.jpg,DsPCBSD+,1,2,{2: 1},{2: 2}
+dspcbsd_S_12603714.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12615468.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_S_12615687.jpg,DsPCBSD+,4,4,"{1: 1, 3: 3, 2: 0}","{1: 1, 2: 1, 3: 2}"
+dspcbsd_S_12615781.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_S_12616657.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_S_12617103.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000062.jpg,DsPCBSD+,4,3,"{3: 3, 2: 1}","{3: 3, 2: 0}"
+dspcbsd_Y_000063.jpg,DsPCBSD+,4,2,"{2: 3, 3: 1}","{2: 1, 3: 1}"
+dspcbsd_Y_000064.jpg,DsPCBSD+,3,2,{2: 3},{2: 2}
+dspcbsd_Y_000119.jpg,DsPCBSD+,9,7,"{3: 8, 2: 1}","{2: 1, 3: 6}"
+dspcbsd_Y_000422.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000423.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000452.jpg,DsPCBSD+,3,1,"{3: 2, 4: 1}","{4: 1, 3: 0}"
+dspcbsd_Y_000456.jpg,DsPCBSD+,1,0,{4: 1},{4: 0}
+dspcbsd_Y_000465.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000473.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000476.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000478.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000479.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000481.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000500.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_000573.jpg,DsPCBSD+,2,3,{4: 2},{4: 3}
+dspcbsd_Y_000736.jpg,DsPCBSD+,2,1,{4: 2},{4: 1}
+dspcbsd_Y_001231.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_Y_001291.jpg,DsPCBSD+,9,10,"{2: 8, 3: 1}","{2: 9, 3: 1}"
+dspcbsd_Y_001339.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_001356.jpg,DsPCBSD+,3,3,"{3: 1, 2: 2}","{3: 1, 2: 2}"
+dspcbsd_Y_001358.jpg,DsPCBSD+,5,3,"{0: 1, 2: 4}","{0: 1, 2: 2}"
+dspcbsd_Y_001372.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_001471.jpg,DsPCBSD+,2,3,"{0: 1, 2: 1, 3: 0}","{3: 1, 0: 1, 2: 1}"
+dspcbsd_Y_001510.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_001560.jpg,DsPCBSD+,3,2,{2: 3},{2: 2}
+dspcbsd_Y_002246.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_002517.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_002632.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_002805.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_Y_002947.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_Y_003061.jpg,DsPCBSD+,1,1,{4: 1},{4: 1}
+dspcbsd_Y_003406.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_003653.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_Y_003799.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_003864.jpg,DsPCBSD+,3,0,"{0: 1, 3: 2}","{0: 0, 3: 0}"
+dspcbsd_Y_004067.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_004186.jpg,DsPCBSD+,6,4,"{2: 6, 0: 0}","{0: 1, 2: 3}"
+dspcbsd_Y_004267.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_004602.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_Y_004638.jpg,DsPCBSD+,2,2,"{2: 2, 4: 0}","{2: 1, 4: 1}"
+dspcbsd_Y_004690.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_Y_006302.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_007234.jpg,DsPCBSD+,1,1,{2: 1},{2: 1}
+dspcbsd_Y_008182.jpg,DsPCBSD+,2,2,{4: 2},{4: 2}
+dspcbsd_Y_009317.jpg,DsPCBSD+,1,1,{0: 1},{0: 1}
+dspcbsd_Y_010386.jpg,DsPCBSD+,3,3,"{3: 1, 2: 2, 0: 0}","{0: 1, 2: 2, 3: 0}"
+dspcbsd_Y_010470.jpg,DsPCBSD+,1,2,"{0: 1, 2: 0}","{2: 1, 0: 1}"
+hripcb_01_missing_hole_02.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_01_missing_hole_08.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_01_missing_hole_09.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_01_mouse_bite_10.jpg,HRIPCB,2,2,"{2: 2, 3: 0}","{2: 1, 3: 1}"
+hripcb_01_mouse_bite_13.jpg,HRIPCB,3,3,"{2: 3, 0: 0}","{2: 2, 0: 1}"
+hripcb_01_open_circuit_02.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_01_open_circuit_03.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_01_open_circuit_20.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_01_short_07.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_01_short_12.jpg,HRIPCB,4,4,{1: 4},{1: 4}
+hripcb_01_spur_07.jpg,HRIPCB,3,1,{3: 3},{3: 1}
+hripcb_01_spur_11.jpg,HRIPCB,3,1,{3: 3},{3: 1}
+hripcb_01_spur_16.jpg,HRIPCB,3,1,{3: 3},{3: 1}
+hripcb_01_spur_17.jpg,HRIPCB,3,3,"{3: 3, 2: 0}","{3: 2, 2: 1}"
+hripcb_01_spurious_copper_02.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_01_spurious_copper_08.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_01_spurious_copper_12.jpg,HRIPCB,3,1,{4: 3},{4: 1}
+hripcb_01_spurious_copper_13.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_01_spurious_copper_20.jpg,HRIPCB,3,2,{4: 3},{4: 2}
+hripcb_04_missing_hole_02.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_04_missing_hole_07.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_04_missing_hole_13.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_04_missing_hole_15.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_04_missing_hole_18.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_04_missing_hole_19.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_04_mouse_bite_02.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_04_mouse_bite_05.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_04_mouse_bite_07.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_04_mouse_bite_08.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_04_mouse_bite_10.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_04_open_circuit_01.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_04_open_circuit_02.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_04_open_circuit_14.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_04_open_circuit_20.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_04_short_06.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_04_short_13.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_04_short_18.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_04_short_20.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_04_spur_04.jpg,HRIPCB,3,3,{3: 3},{3: 3}
+hripcb_04_spur_11.jpg,HRIPCB,3,3,{3: 3},{3: 3}
+hripcb_04_spur_12.jpg,HRIPCB,3,3,{3: 3},{3: 3}
+hripcb_04_spur_15.jpg,HRIPCB,3,3,{3: 3},{3: 3}
+hripcb_04_spurious_copper_04.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_04_spurious_copper_08.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_04_spurious_copper_13.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_04_spurious_copper_17.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_05_mouse_bite_01.jpg,HRIPCB,5,5,"{2: 5, 3: 0}","{2: 4, 3: 1}"
+hripcb_05_open_circuit_05.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_05_open_circuit_10.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_05_short_03.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_05_short_09.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_05_spur_04.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_05_spurious_copper_08.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_06_missing_hole_01.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_06_missing_hole_02.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_06_missing_hole_03.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_06_missing_hole_10.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_06_mouse_bite_01.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_06_mouse_bite_08.jpg,HRIPCB,6,6,"{2: 6, 3: 0}","{2: 5, 3: 1}"
+hripcb_06_open_circuit_09.jpg,HRIPCB,5,3,{0: 5},{0: 3}
+hripcb_06_short_10.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_06_short_11.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_06_spur_01.jpg,HRIPCB,5,4,{3: 5},{3: 4}
+hripcb_06_spur_03.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_06_spurious_copper_03.jpg,HRIPCB,5,4,{4: 5},{4: 4}
+hripcb_06_spurious_copper_06.jpg,HRIPCB,5,6,"{4: 5, 0: 0}","{4: 5, 0: 1}"
+hripcb_07_missing_hole_09.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_07_mouse_bite_10.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_07_spur_08.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_08_mouse_bite_08.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_08_open_circuit_10.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_08_spur_02.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_08_spur_03.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_08_spur_09.jpg,HRIPCB,5,6,{3: 5},{3: 6}
+hripcb_08_spurious_copper_05.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_08_spurious_copper_10.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_09_missing_hole_01.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_09_missing_hole_10.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_09_mouse_bite_06.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_09_open_circuit_01.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_09_open_circuit_02.jpg,HRIPCB,6,6,{0: 6},{0: 6}
+hripcb_09_short_10.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_09_spurious_copper_05.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_10_missing_hole_04.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_10_mouse_bite_03.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_10_open_circuit_01.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_10_short_03.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_10_short_05.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_10_spur_02.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_11_mouse_bite_04.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_11_mouse_bite_06.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_11_mouse_bite_09.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_11_open_circuit_01.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_11_open_circuit_04.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_11_short_03.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_11_short_04.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_11_spurious_copper_01.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_12_open_circuit_06.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_12_short_05.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_12_short_07.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_12_spur_10.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_12_spurious_copper_09.jpg,HRIPCB,5,6,{4: 5},{4: 6}
+hripcb_rot_01_missing_hole_02.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_rot_01_missing_hole_08.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_rot_01_missing_hole_09.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_rot_01_mouse_bite_10.jpg,HRIPCB,2,3,"{2: 2, 0: 0, 3: 0}","{3: 2, 0: 1, 2: 0}"
+hripcb_rot_01_mouse_bite_13.jpg,HRIPCB,3,2,{2: 3},{2: 2}
+hripcb_rot_01_open_circuit_02.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_rot_01_open_circuit_03.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_rot_01_open_circuit_20.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_rot_01_short_07.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_rot_01_short_12.jpg,HRIPCB,4,4,{1: 4},{1: 4}
+hripcb_rot_01_spur_07.jpg,HRIPCB,3,1,{3: 3},{3: 1}
+hripcb_rot_01_spur_11.jpg,HRIPCB,3,1,{3: 3},{3: 1}
+hripcb_rot_01_spur_16.jpg,HRIPCB,3,1,{3: 3},{3: 1}
+hripcb_rot_01_spur_17.jpg,HRIPCB,3,0,{3: 3},{3: 0}
+hripcb_rot_01_spurious_copper_02.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_rot_01_spurious_copper_08.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_rot_01_spurious_copper_12.jpg,HRIPCB,3,1,{4: 3},{4: 1}
+hripcb_rot_01_spurious_copper_13.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_rot_01_spurious_copper_20.jpg,HRIPCB,3,2,{4: 3},{4: 2}
+hripcb_rot_04_missing_hole_02.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_rot_04_missing_hole_07.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_rot_04_missing_hole_13.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_rot_04_missing_hole_15.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_rot_04_missing_hole_18.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_rot_04_missing_hole_19.jpg,HRIPCB,3,3,{5: 3},{5: 3}
+hripcb_rot_04_mouse_bite_02.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_rot_04_mouse_bite_05.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_rot_04_mouse_bite_07.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_rot_04_mouse_bite_08.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_rot_04_mouse_bite_10.jpg,HRIPCB,3,3,{2: 3},{2: 3}
+hripcb_rot_04_open_circuit_01.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_rot_04_open_circuit_02.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_rot_04_open_circuit_14.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_rot_04_open_circuit_20.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_rot_04_short_06.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_rot_04_short_13.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_rot_04_short_18.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_rot_04_short_20.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_rot_04_spur_04.jpg,HRIPCB,3,3,{3: 3},{3: 3}
+hripcb_rot_04_spur_11.jpg,HRIPCB,3,3,{3: 3},{3: 3}
+hripcb_rot_04_spur_12.jpg,HRIPCB,3,3,{3: 3},{3: 3}
+hripcb_rot_04_spur_15.jpg,HRIPCB,3,3,{3: 3},{3: 3}
+hripcb_rot_04_spurious_copper_04.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_rot_04_spurious_copper_08.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_rot_04_spurious_copper_13.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_rot_04_spurious_copper_17.jpg,HRIPCB,3,3,{4: 3},{4: 3}
+hripcb_rot_05_mouse_bite_01.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_rot_05_open_circuit_05.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_rot_05_open_circuit_10.jpg,HRIPCB,3,3,{0: 3},{0: 3}
+hripcb_rot_05_short_03.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_rot_05_short_09.jpg,HRIPCB,3,3,{1: 3},{1: 3}
+hripcb_rot_05_spur_04.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_rot_05_spurious_copper_08.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_rot_06_missing_hole_01.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_rot_06_missing_hole_02.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_rot_06_missing_hole_03.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_rot_06_missing_hole_10.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_rot_06_mouse_bite_01.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_rot_06_mouse_bite_08.jpg,HRIPCB,6,5,{2: 6},{2: 5}
+hripcb_rot_06_open_circuit_09.jpg,HRIPCB,5,4,{0: 5},{0: 4}
+hripcb_rot_06_short_10.jpg,HRIPCB,5,5,"{1: 5, 3: 0}","{1: 4, 3: 1}"
+hripcb_rot_06_short_11.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_rot_06_spur_01.jpg,HRIPCB,5,4,{3: 5},{3: 4}
+hripcb_rot_06_spur_03.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_rot_06_spurious_copper_03.jpg,HRIPCB,5,4,{4: 5},{4: 4}
+hripcb_rot_06_spurious_copper_06.jpg,HRIPCB,5,4,{4: 5},{4: 4}
+hripcb_rot_07_missing_hole_09.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_rot_07_mouse_bite_10.jpg,HRIPCB,5,6,"{2: 5, 0: 0}","{2: 5, 0: 1}"
+hripcb_rot_07_spur_08.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_rot_08_mouse_bite_08.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_rot_08_open_circuit_10.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_rot_08_spur_02.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_rot_08_spur_03.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_rot_08_spur_09.jpg,HRIPCB,5,6,{3: 5},{3: 6}
+hripcb_rot_08_spurious_copper_05.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_rot_08_spurious_copper_10.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_rot_09_missing_hole_01.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_rot_09_missing_hole_10.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_rot_09_mouse_bite_06.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_rot_09_open_circuit_01.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_rot_09_open_circuit_02.jpg,HRIPCB,6,5,{0: 6},{0: 5}
+hripcb_rot_09_short_10.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_rot_09_spurious_copper_05.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_rot_10_missing_hole_04.jpg,HRIPCB,5,5,{5: 5},{5: 5}
+hripcb_rot_10_mouse_bite_03.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_rot_10_open_circuit_01.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_rot_10_short_03.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_rot_10_short_05.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_rot_10_spur_02.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_rot_11_mouse_bite_04.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_rot_11_mouse_bite_06.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_rot_11_mouse_bite_09.jpg,HRIPCB,5,5,{2: 5},{2: 5}
+hripcb_rot_11_open_circuit_01.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_rot_11_open_circuit_04.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_rot_11_short_03.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_rot_11_short_04.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_rot_11_spurious_copper_01.jpg,HRIPCB,5,5,{4: 5},{4: 5}
+hripcb_rot_12_open_circuit_06.jpg,HRIPCB,5,5,{0: 5},{0: 5}
+hripcb_rot_12_short_05.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_rot_12_short_07.jpg,HRIPCB,5,5,{1: 5},{1: 5}
+hripcb_rot_12_spur_10.jpg,HRIPCB,5,5,{3: 5},{3: 5}
+hripcb_rot_12_spurious_copper_09.jpg,HRIPCB,5,6,{4: 5},{4: 6}
+tddpcb_l_light_01_missing_hole_02_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_01_missing_hole_04_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_01_missing_hole_06_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_01_missing_hole_06_3_600.jpg,TDD-PCB,2,3,"{5: 2, 0: 0}","{5: 2, 0: 1}"
+tddpcb_l_light_01_missing_hole_08_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_01_missing_hole_08_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_01_missing_hole_09_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_01_missing_hole_10_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_01_missing_hole_11_5_600.jpg,TDD-PCB,1,2,"{5: 1, 0: 0}","{5: 1, 0: 1}"
+tddpcb_l_light_01_missing_hole_13_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_01_missing_hole_14_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_01_missing_hole_15_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_01_missing_hole_16_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_01_missing_hole_16_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_01_missing_hole_19_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_01_missing_hole_20_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_01_mouse_bite_02_2_600.jpg,TDD-PCB,1,2,"{2: 1, 0: 0}","{2: 1, 0: 1}"
+tddpcb_l_light_01_mouse_bite_04_1_600.jpg,TDD-PCB,2,2,{2: 2},{2: 2}
+tddpcb_l_light_01_mouse_bite_04_3_600.jpg,TDD-PCB,1,2,"{2: 1, 0: 0}","{2: 1, 0: 1}"
+tddpcb_l_light_01_mouse_bite_05_1_600.jpg,TDD-PCB,2,2,{2: 2},{2: 2}
+tddpcb_l_light_01_mouse_bite_05_2_600.jpg,TDD-PCB,1,2,{2: 1},{2: 2}
+tddpcb_l_light_01_mouse_bite_06_1_600.jpg,TDD-PCB,2,2,{2: 2},{2: 2}
+tddpcb_l_light_01_mouse_bite_06_2_600.jpg,TDD-PCB,1,1,{2: 1},{2: 1}
+tddpcb_l_light_01_open_circuit_03_1_600.jpg,TDD-PCB,1,1,{0: 1},{0: 1}
+tddpcb_l_light_01_open_circuit_04_2_600.jpg,TDD-PCB,1,1,{0: 1},{0: 1}
+tddpcb_l_light_01_open_circuit_05_2_600.jpg,TDD-PCB,1,1,{0: 1},{0: 1}
+tddpcb_l_light_01_open_circuit_08_1_600.jpg,TDD-PCB,1,1,{0: 1},{0: 1}
+tddpcb_l_light_01_open_circuit_09_2_600.jpg,TDD-PCB,1,1,{0: 1},{0: 1}
+tddpcb_l_light_01_open_circuit_11_1_600.jpg,TDD-PCB,2,2,{0: 2},{0: 2}
+tddpcb_l_light_01_open_circuit_12_2_600.jpg,TDD-PCB,2,2,{0: 2},{0: 2}
+tddpcb_l_light_01_open_circuit_18_1_600.jpg,TDD-PCB,2,2,{0: 2},{0: 2}
+tddpcb_l_light_01_open_circuit_18_2_600.jpg,TDD-PCB,1,2,{0: 1},{0: 2}
+tddpcb_l_light_01_open_circuit_19_1_600.jpg,TDD-PCB,1,1,{0: 1},{0: 1}
+tddpcb_l_light_01_short_01_3_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_01_short_02_1_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_01_short_03_1_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_01_short_06_2_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_01_short_07_1_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_01_short_07_2_600.jpg,TDD-PCB,2,2,"{1: 2, 0: 0}","{1: 1, 0: 1}"
+tddpcb_l_light_01_short_09_3_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_01_short_12_2_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_01_short_13_2_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_01_short_14_2_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_01_short_14_3_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_01_short_15_3_600.jpg,TDD-PCB,1,2,"{1: 1, 0: 0}","{1: 1, 0: 1}"
+tddpcb_l_light_01_short_16_2_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_01_short_16_3_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_01_short_18_2_600.jpg,TDD-PCB,3,3,{1: 3},{1: 3}
+tddpcb_l_light_01_short_20_2_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_01_spur_01_2_600.jpg,TDD-PCB,1,2,"{3: 1, 0: 0}","{3: 1, 0: 1}"
+tddpcb_l_light_01_spur_04_2_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_01_spur_05_3_600.jpg,TDD-PCB,1,2,"{3: 1, 0: 0}","{3: 1, 0: 1}"
+tddpcb_l_light_01_spur_06_1_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_01_spur_10_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_01_spur_14_1_600.jpg,TDD-PCB,3,4,"{3: 3, 0: 0}","{3: 3, 0: 1}"
+tddpcb_l_light_01_spurious_copper_02_1_600.jpg,TDD-PCB,1,1,{4: 1},{4: 1}
+tddpcb_l_light_01_spurious_copper_02_2_600.jpg,TDD-PCB,2,3,"{4: 2, 0: 0}","{4: 2, 0: 1}"
+tddpcb_l_light_01_spurious_copper_04_3_600.jpg,TDD-PCB,1,2,"{4: 1, 0: 0}","{4: 1, 0: 1}"
+tddpcb_l_light_01_spurious_copper_06_1_600.jpg,TDD-PCB,1,1,{4: 1},{4: 1}
+tddpcb_l_light_01_spurious_copper_07_1_600.jpg,TDD-PCB,2,2,{4: 2},{4: 2}
+tddpcb_l_light_01_spurious_copper_07_2_600.jpg,TDD-PCB,2,2,{4: 2},{4: 2}
+tddpcb_l_light_01_spurious_copper_08_1_600.jpg,TDD-PCB,1,1,{4: 1},{4: 1}
+tddpcb_l_light_01_spurious_copper_09_1_600.jpg,TDD-PCB,2,3,"{4: 2, 0: 0}","{4: 2, 0: 1}"
+tddpcb_l_light_01_spurious_copper_11_1_600.jpg,TDD-PCB,1,1,{4: 1},{4: 1}
+tddpcb_l_light_01_spurious_copper_14_2_600.jpg,TDD-PCB,2,4,"{4: 2, 0: 0}","{4: 3, 0: 1}"
+tddpcb_l_light_01_spurious_copper_16_2_600.jpg,TDD-PCB,1,1,{4: 1},{4: 1}
+tddpcb_l_light_04_missing_hole_01_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_04_missing_hole_02_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_04_missing_hole_02_4_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_04_missing_hole_08_5_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_04_missing_hole_09_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_04_missing_hole_14_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_04_missing_hole_15_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_04_missing_hole_16_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_04_missing_hole_19_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_04_open_circuit_02_1_600.jpg,TDD-PCB,1,1,{0: 1},{0: 1}
+tddpcb_l_light_04_short_01_3_600.jpg,TDD-PCB,3,3,{1: 3},{1: 3}
+tddpcb_l_light_04_short_08_1_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_04_short_08_2_600.jpg,TDD-PCB,3,3,{1: 3},{1: 3}
+tddpcb_l_light_04_short_08_3_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_04_short_09_3_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_04_short_10_1_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_04_short_11_1_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_04_short_11_4_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_04_short_12_3_600.jpg,TDD-PCB,1,1,{1: 1},{1: 1}
+tddpcb_l_light_04_short_13_1_600.jpg,TDD-PCB,2,2,{1: 2},{1: 2}
+tddpcb_l_light_04_spur_01_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_04_spur_01_5_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_04_spur_03_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_04_spur_03_2_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_04_spur_04_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_04_spur_04_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_04_spur_06_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_04_spur_06_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_04_spur_07_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_04_spur_10_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_04_spur_11_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_04_spur_12_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_04_spur_13_3_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_04_spur_15_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_04_spur_18_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_04_spur_18_3_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_04_spur_19_2_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_04_spur_20_4_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_05_missing_hole_01_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_05_missing_hole_04_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_05_missing_hole_04_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_05_missing_hole_05_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_05_missing_hole_06_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_05_missing_hole_06_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_05_missing_hole_06_5_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_05_missing_hole_07_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_05_missing_hole_08_2_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_05_missing_hole_08_3_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_05_missing_hole_09_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_05_missing_hole_09_2_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_05_spur_02_1_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_05_spur_02_3_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_05_spur_03_3_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_05_spur_03_5_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_05_spur_05_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_05_spur_06_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_05_spur_06_4_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_05_spur_06_5_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_05_spur_07_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_05_spur_07_3_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_05_spur_08_3_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_05_spur_08_4_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_05_spur_08_5_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_05_spur_09_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_05_spur_09_4_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_05_spur_10_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_06_missing_hole_01_2_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_06_missing_hole_02_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_06_missing_hole_03_2_600.jpg,TDD-PCB,1,2,{5: 1},{5: 2}
+tddpcb_l_light_06_missing_hole_04_3_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_06_missing_hole_05_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_06_missing_hole_05_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_06_missing_hole_05_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_06_missing_hole_05_4_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_06_missing_hole_07_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_06_missing_hole_07_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_06_missing_hole_09_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_06_missing_hole_10_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_06_missing_hole_10_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_06_spur_01_2_600.jpg,TDD-PCB,2,3,{3: 2},{3: 3}
+tddpcb_l_light_06_spur_02_3_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_06_spur_02_4_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_06_spur_02_5_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_06_spur_03_2_600.jpg,TDD-PCB,2,1,{3: 2},{3: 1}
+tddpcb_l_light_06_spur_03_5_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_06_spur_04_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_06_spur_05_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_06_spur_06_5_600.jpg,TDD-PCB,2,3,{3: 2},{3: 3}
+tddpcb_l_light_06_spur_07_4_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_06_spur_08_4_600.jpg,TDD-PCB,3,2,{3: 3},{3: 2}
+tddpcb_l_light_06_spur_09_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_06_spur_10_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_07_missing_hole_01_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_07_missing_hole_01_4_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_07_missing_hole_03_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_07_missing_hole_03_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_07_missing_hole_04_3_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_07_missing_hole_04_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_07_missing_hole_06_3_600.jpg,TDD-PCB,3,4,{5: 3},{5: 4}
+tddpcb_l_light_07_missing_hole_07_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_07_missing_hole_07_5_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_07_missing_hole_08_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_07_missing_hole_09_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_07_missing_hole_09_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_07_missing_hole_09_4_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_l_light_07_spur_01_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_07_spur_01_4_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_07_spur_02_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_07_spur_02_4_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_07_spur_03_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_07_spur_03_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_07_spur_03_4_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_07_spur_04_3_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_07_spur_05_3_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_07_spur_06_3_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_07_spur_07_3_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_07_spur_07_4_600.jpg,TDD-PCB,4,4,{3: 4},{3: 4}
+tddpcb_l_light_07_spur_08_5_600.jpg,TDD-PCB,4,4,{3: 4},{3: 4}
+tddpcb_l_light_07_spur_09_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_07_spur_10_3_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_08_missing_hole_01_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_08_missing_hole_02_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_08_missing_hole_02_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_08_missing_hole_03_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_08_missing_hole_04_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_08_missing_hole_06_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_08_missing_hole_06_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_08_missing_hole_06_4_600.jpg,TDD-PCB,3,4,{5: 3},{5: 4}
+tddpcb_l_light_08_missing_hole_07_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_08_missing_hole_07_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_08_missing_hole_09_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_08_missing_hole_10_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_08_spur_02_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_08_spur_02_3_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_08_spur_02_5_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_08_spur_03_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_08_spur_04_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_08_spur_04_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_08_spur_05_3_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_08_spur_05_4_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_08_spur_05_5_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_08_spur_06_3_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_08_spur_08_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_08_spur_08_5_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_08_spur_09_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_08_spur_09_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_08_spur_09_3_600.jpg,TDD-PCB,2,3,{3: 2},{3: 3}
+tddpcb_l_light_08_spur_10_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_09_missing_hole_02_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_09_missing_hole_02_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_09_missing_hole_02_4_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_09_missing_hole_03_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_09_missing_hole_04_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_09_missing_hole_04_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_09_missing_hole_05_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_09_missing_hole_06_2_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_09_missing_hole_07_3_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_l_light_09_missing_hole_08_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_09_missing_hole_09_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_09_missing_hole_09_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_09_missing_hole_09_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_09_missing_hole_09_4_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_09_missing_hole_10_4_600.jpg,TDD-PCB,2,3,{5: 2},{5: 3}
+tddpcb_l_light_09_spur_02_4_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_09_spur_03_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_09_spur_03_5_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_09_spur_04_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_09_spur_05_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_09_spur_05_5_600.jpg,TDD-PCB,5,5,{3: 5},{3: 5}
+tddpcb_l_light_09_spur_06_4_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_09_spur_08_5_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_09_spur_09_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_09_spur_09_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_09_spur_09_4_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_09_spur_10_1_600.jpg,TDD-PCB,1,2,{3: 1},{3: 2}
+tddpcb_l_light_10_missing_hole_02_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_10_missing_hole_02_4_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_10_missing_hole_02_5_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_l_light_10_missing_hole_03_4_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_l_light_10_missing_hole_04_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_10_missing_hole_05_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_10_missing_hole_05_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_10_spur_01_4_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_10_spur_01_5_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_10_spur_02_4_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_10_spur_04_4_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_10_spur_05_3_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_11_missing_hole_01_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_11_missing_hole_01_3_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_11_missing_hole_01_4_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_11_missing_hole_01_5_600.jpg,TDD-PCB,5,5,{5: 5},{5: 5}
+tddpcb_l_light_11_missing_hole_02_4_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_11_missing_hole_02_5_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_11_missing_hole_03_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_11_missing_hole_04_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_11_missing_hole_06_2_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_11_missing_hole_06_3_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_11_missing_hole_07_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_11_missing_hole_07_2_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_11_missing_hole_08_2_600.jpg,TDD-PCB,3,4,{5: 3},{5: 4}
+tddpcb_l_light_11_missing_hole_08_4_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_11_missing_hole_09_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_11_missing_hole_09_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_11_missing_hole_09_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_11_missing_hole_09_5_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_l_light_11_missing_hole_10_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_11_missing_hole_10_5_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_l_light_11_spur_01_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_11_spur_01_3_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_11_spur_01_4_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_11_spur_03_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_11_spur_04_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_11_spur_05_1_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_11_spur_05_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_11_spur_06_1_600.jpg,TDD-PCB,4,4,{3: 4},{3: 4}
+tddpcb_l_light_11_spur_09_1_600.jpg,TDD-PCB,4,4,{3: 4},{3: 4}
+tddpcb_l_light_11_spur_09_4_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_11_spur_09_5_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_12_missing_hole_01_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_12_missing_hole_02_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_12_missing_hole_02_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_12_missing_hole_04_3_600.jpg,TDD-PCB,5,5,{5: 5},{5: 5}
+tddpcb_l_light_12_missing_hole_04_5_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_l_light_12_missing_hole_05_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_12_missing_hole_05_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_12_missing_hole_05_3_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_l_light_12_missing_hole_07_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_l_light_12_missing_hole_07_5_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_l_light_12_missing_hole_08_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_12_missing_hole_08_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_l_light_12_missing_hole_09_4_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_l_light_12_spur_01_2_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_12_spur_01_5_600.jpg,TDD-PCB,5,5,{3: 5},{3: 5}
+tddpcb_l_light_12_spur_02_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_12_spur_02_4_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_12_spur_03_1_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_12_spur_04_2_600.jpg,TDD-PCB,5,5,{3: 5},{3: 5}
+tddpcb_l_light_12_spur_04_3_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_12_spur_05_3_600.jpg,TDD-PCB,4,4,{3: 4},{3: 4}
+tddpcb_l_light_12_spur_07_1_600.jpg,TDD-PCB,1,1,{3: 1},{3: 1}
+tddpcb_l_light_12_spur_07_3_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_12_spur_07_4_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_l_light_12_spur_07_5_600.jpg,TDD-PCB,5,5,{3: 5},{3: 5}
+tddpcb_l_light_12_spur_08_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_l_light_12_spur_09_5_600.jpg,TDD-PCB,5,5,{3: 5},{3: 5}
+tddpcb_l_light_12_spur_10_4_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_light_01_missing_hole_01_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_01_missing_hole_02_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_01_missing_hole_05_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_01_missing_hole_08_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_01_missing_hole_09_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_01_missing_hole_09_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_01_missing_hole_10_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_01_missing_hole_11_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_01_missing_hole_11_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_01_missing_hole_12_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_01_missing_hole_13_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_01_missing_hole_13_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_01_missing_hole_14_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_01_missing_hole_16_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_01_missing_hole_20_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_01_spur_02_1_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_light_01_spur_06_1_600.jpg,TDD-PCB,3,3,{3: 3},{3: 3}
+tddpcb_light_01_spur_11_2_600.jpg,TDD-PCB,2,2,{3: 2},{3: 2}
+tddpcb_light_04_missing_hole_01_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_04_missing_hole_02_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_04_missing_hole_03_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_04_missing_hole_03_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_04_missing_hole_05_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_04_missing_hole_06_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_04_missing_hole_07_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_04_missing_hole_08_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_04_missing_hole_09_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_04_missing_hole_09_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_04_missing_hole_10_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_light_04_missing_hole_10_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_04_missing_hole_12_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_04_missing_hole_12_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_04_missing_hole_13_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_04_missing_hole_14_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_04_missing_hole_14_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_04_missing_hole_17_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_04_missing_hole_18_2_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_light_05_missing_hole_01_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_05_missing_hole_03_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_05_missing_hole_04_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_05_missing_hole_04_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_05_missing_hole_04_5_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_light_05_missing_hole_07_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_05_missing_hole_07_4_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_05_missing_hole_08_3_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_light_05_missing_hole_09_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_05_missing_hole_09_2_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_light_05_missing_hole_10_4_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_06_missing_hole_02_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_06_missing_hole_03_1_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_light_06_missing_hole_03_2_600.jpg,TDD-PCB,1,2,{5: 1},{5: 2}
+tddpcb_light_06_missing_hole_04_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_06_missing_hole_04_2_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_light_06_missing_hole_05_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_light_06_missing_hole_05_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_06_missing_hole_05_5_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_light_06_missing_hole_06_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_06_missing_hole_06_5_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_06_missing_hole_08_1_600.jpg,TDD-PCB,4,4,{5: 4},{5: 4}
+tddpcb_light_06_missing_hole_09_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_06_missing_hole_10_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_07_missing_hole_02_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_07_missing_hole_02_3_600.jpg,TDD-PCB,1,0,{5: 1},{5: 0}
+tddpcb_light_07_missing_hole_04_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_07_missing_hole_05_1_600.jpg,TDD-PCB,3,3,{5: 3},{5: 3}
+tddpcb_light_07_missing_hole_06_3_600.jpg,TDD-PCB,3,4,{5: 3},{5: 4}
+tddpcb_light_07_missing_hole_07_1_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_07_missing_hole_07_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_07_missing_hole_08_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_07_missing_hole_08_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_07_missing_hole_09_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_07_missing_hole_10_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_08_missing_hole_01_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_08_missing_hole_01_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_08_missing_hole_01_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_08_missing_hole_01_4_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_08_missing_hole_02_1_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_08_missing_hole_02_2_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_08_missing_hole_02_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_08_missing_hole_04_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_08_missing_hole_04_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_08_missing_hole_04_4_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_08_missing_hole_04_5_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_08_missing_hole_05_3_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}
+tddpcb_light_08_missing_hole_05_4_600.jpg,TDD-PCB,2,3,{5: 2},{5: 3}
+tddpcb_light_08_missing_hole_06_3_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_08_missing_hole_07_2_600.jpg,TDD-PCB,2,2,{5: 2},{5: 2}
+tddpcb_light_08_missing_hole_07_5_600.jpg,TDD-PCB,1,1,{5: 1},{5: 1}

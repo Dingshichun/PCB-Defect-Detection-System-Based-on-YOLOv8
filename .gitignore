@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+
+# Training runs
+runs/
+
+# Data (large files)
+data/raw/
+data/processed/
+
+# Weights (large files)
+weights/*.pt
+*.pt
+
+# Outputs — logs & generated artifacts
+outputs/*.log
+outputs/models/
+outputs/visualizations/pred_*.jpg
+
+# Claude AI
+.claude/
+
+# Environment
+.env

@@ -1,0 +1,120 @@
+{
+  "dataset": "merged",
+  "num_classes": 6,
+  "classes": {
+    "0": "open",
+    "1": "short",
+    "2": "mouse_bite",
+    "3": "spur",
+    "4": "spurious_copper",
+    "5": "missing_hole"
+  },
+  "train": {
+    "num_images": 6372,
+    "num_objects": 17721,
+    "per_class": {
+      "2": 3432,
+      "1": 2254,
+      "3": 4005,
+      "4": 2678,
+      "0": 2960,
+      "5": 2392
+    },
+    "source_counts": {
+      "deeppcb": 808,
+      "dspcbsd": 2903,
+      "hripcb": 978,
+      "tddpcb": 1683
+    },
+    "resolution_stats": {
+      "mean_width": 780.5015693659761,
+      "mean_height": 687.637633396108,
+      "min_width": 108,
+      "min_height": 108,
+      "max_width": 3437,
+      "max_height": 2957
+    },
+    "bbox_area_stats": {
+      "mean": 1992.234832269703,
+      "std": 2546.720612801741,
+      "p25": 482.99580000000003,
+      "p50": 1054.01088,
+      "p75": 2359.9203406713,
+      "small_pct": 48.75571356018283,
+      "medium_pct": 49.06607979233677,
+      "large_pct": 2.1782066474803905
+    }
+  },
+  "val": {
+    "num_images": 1511,
+    "num_objects": 4042,
+    "per_class": {
+      "0": 679,
+      "1": 522,
+      "2": 804,
+      "3": 900,
+      "4": 589,
+      "5": 548
+    },
+    "source_counts": {
+      "deeppcb": 192,
+      "dspcbsd": 715,
+      "hripcb": 204,
+      "tddpcb": 400
+    },
+    "resolution_stats": {
+      "mean_width": 738.1647915287889,
+      "mean_height": 654.2250165453343,
+      "min_width": 108,
+      "min_height": 108,
+      "max_width": 3437,
+      "max_height": 2957
+    },
+    "bbox_area_stats": {
+      "mean": 1865.793320160981,
+      "std": 2584.263826677444,
+      "p25": 462.0042,
+      "p50": 1008.0,
+      "p75": 1886.77230187248,
+      "small_pct": 51.06382978723404,
+      "medium_pct": 47.154873824839186,
+      "large_pct": 1.7812963879267687
+    }
+  },
+  "test": {
+    "num_images": 2233,
+    "num_objects": 6437,
+    "per_class": {
+      "0": 1150,
+      "2": 1306,
+      "3": 1434,
+      "4": 921,
+      "1": 875,
+      "5": 751
+    },
+    "source_counts": {
+      "deeppcb": 500,
+      "dspcbsd": 948,
+      "hripcb": 204,
+      "tddpcb": 581
+    },
+    "resolution_stats": {
+      "mean_width": 655.7124944021496,
+      "mean_height": 599.2422749664129,
+      "min_width": 108,
+      "min_height": 108,
+      "max_width": 3437,
+      "max_height": 2957
+    },
+    "bbox_area_stats": {
+      "mean": 1644.9027582911517,
+      "std": 2081.3900620323598,
+      "p25": 560.0560014,
+      "p50": 1055.98976,
+      "p75": 1680.0153599999999,
+      "small_pct": 47.80177101134069,
+      "medium_pct": 50.84666770234582,
+      "large_pct": 1.3515612863135
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source_errors": {
+    "DeepPCB": {
+      "fn": 21,
+      "fp": 37,
+      "total_gt": 1148
+    },
+    "DsPCBSD+": {
+      "fn": 223,
+      "fp": 145,
+      "total_gt": 1302
+    },
+    "HRIPCB": {
+      "fn": 40,
+      "fp": 15,
+      "total_gt": 824
+    },
+    "TDD-PCB": {
+      "fn": 4,
+      "fp": 28,
+      "total_gt": 768
+    }
+  },
+  "class_errors": {
+    "open": {
+      "fn": 24,
+      "fp": 57,
+      "total_gt": 679
+    },
+    "short": {
+      "fn": 20,
+      "fp": 31,
+      "total_gt": 522
+    },
+    "mouse_bite": {
+      "fn": 82,
+      "fp": 45,
+      "total_gt": 804
+    },
+    "spur": {
+      "fn": 109,
+      "fp": 38,
+      "total_gt": 900
+    },
+    "spurious_copper": {
+      "fn": 52,
+      "fp": 46,
+      "total_gt": 589
+    },
+    "missing_hole": {
+      "fn": 1,
+      "fp": 8,
+      "total_gt": 548
+    }
+  }
+}
