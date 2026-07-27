@@ -32,3 +32,5 @@ outputs/visualizations/pred_*.jpg
 
 # Environment
 .env
+
+plan.md
